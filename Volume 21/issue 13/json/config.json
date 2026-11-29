@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Chrono-Bastion of Vex-Prime — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T08:57:28Z"
+		}, {
+			"label":	"CYBORD & DARK-COM-2 Temporal Sync",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T08:57:33Z"
+		}, {
+			"label":	"Piercing the Phase-Delay Field",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T08:57:39Z"
+		}, {
+			"label":	"Temporal Hangar Assault",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T08:57:44Z"
+		}, {
+			"label":	"Mapping the Stasis Oscillators",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T08:57:49Z"
+		}, {
+			"label":	"Ambush of the Chrono-Wardens",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T08:57:54Z"
+		}, {
+			"label":	"Purifying the Chrono-Pendulum",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T08:57:59Z"
+		}, {
+			"label":	"Synchronizing the Stargate Clock",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T08:58:04Z"
+		}, {
+			"label":	"Defeat of Archon Vex-Prime",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T08:58:09Z"
+		}, {
+			"label":	"Stronghold Twelve Liberated",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T08:58:13Z"
+		}, {
+			"label":	"Target Thirteen: The Dread-Forge Citadel",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T08:58:18Z"
+		}, {
+			"label":	"Twelve Strongholds Fallen",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T08:58:22Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Chrono Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T08:58:27Z"
+		}, {
+			"label":	"The Chrono-Bastion of Vex-Prime — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T08:58:32Z"
+		}]
+}

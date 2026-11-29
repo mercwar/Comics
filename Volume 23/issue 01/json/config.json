@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Astral Gate of Warden Orin — Volume 23 Premiere Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:42:52Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Deep-Space Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:42:56Z"
+		}, {
+			"label":	"Answering the Distress Signal",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:43:01Z"
+		}, {
+			"label":	"Defending the Dock",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:43:07Z"
+		}, {
+			"label":	"The Star-Key's Warning",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:43:11Z"
+		}, {
+			"label":	"Orin's Quarantine Wall",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:43:15Z"
+		}, {
+			"label":	"Opening the Seal Safely",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:43:19Z"
+		}, {
+			"label":	"Proving Peaceful Intent",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:43:24Z"
+		}, {
+			"label":	"A Reluctant Warning from Orin",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:43:29Z"
+		}, {
+			"label":	"The Astral Gate Opens",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:43:34Z"
+		}, {
+			"label":	"Prime Architect Solon's Decree",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:43:38Z"
+		}, {
+			"label":	"A Mission to Save Two Galaxies",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:43:43Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Astral Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:43:48Z"
+		}, {
+			"label":	"The Astral Gate of Warden Orin — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:43:52Z"
+		}]
+}

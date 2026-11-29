@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Singularity Citadel of Kael-Dread — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T08:56:04Z"
+		}, {
+			"label":	"AVIS-SEARCH & CL2 Telemetry Grid",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T08:56:08Z"
+		}, {
+			"label":	"Approach to the Event Horizon",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T08:56:14Z"
+		}, {
+			"label":	"Crimson Bastion Landing",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T08:56:18Z"
+		}, {
+			"label":	"Zero-Point Siphon Grid",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T08:56:24Z"
+		}, {
+			"label":	"Ambush of the Singularity Wardens",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T08:56:28Z"
+		}, {
+			"label":	"Stabilizing the Containment Rings",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T08:56:33Z"
+		}, {
+			"label":	"Overriding the Zero-Point Relay",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T08:56:37Z"
+		}, {
+			"label":	"Duel at the Singularity Throne",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T08:56:42Z"
+		}, {
+			"label":	"Stronghold Eleven Liberated",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T08:56:47Z"
+		}, {
+			"label":	"Target Twelve: The Chrono-Bastion",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T08:56:51Z"
+		}, {
+			"label":	"Eleven Strongholds Fallen",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T08:56:56Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Singularity Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T08:57:01Z"
+		}, {
+			"label":	"The Singularity Citadel of Kael-Dread — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T08:57:06Z"
+		}]
+}

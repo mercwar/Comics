@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Sunken Archive — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:45:34Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Deep-Space Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:45:38Z"
+		}, {
+			"label":	"Diving into the Nebula Ocean",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:45:42Z"
+		}, {
+			"label":	"Holding the Flooded Gallery",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:45:47Z"
+		}, {
+			"label":	"The First Light's True History",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:45:51Z"
+		}, {
+			"label":	"Pressure Breach in the Rotunda",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:45:55Z"
+		}, {
+			"label":	"Fusing the Dome Fractures",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:46:00Z"
+		}, {
+			"label":	"Broadcasting the Lost Truth",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:46:06Z"
+		}, {
+			"label":	"Showdown at the Memory Dais",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:46:11Z"
+		}, {
+			"label":	"Rising from the Sunken Archive",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:46:16Z"
+		}, {
+			"label":	"Distress Call from the Rift Watchers",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:46:20Z"
+		}, {
+			"label":	"Part 3 Finale — Race to Save the Rift Watchers",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:46:26Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Astral Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:46:30Z"
+		}, {
+			"label":	"The Sunken Archive — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:46:36Z"
+		}]
+}

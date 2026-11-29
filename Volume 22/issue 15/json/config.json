@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Sovereign Vael's Neural Throne — Volume Finale Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:38:32Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tech Promo",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:38:37Z"
+		}, {
+			"label":	"Storming the Imperial Citadel",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:38:41Z"
+		}, {
+			"label":	"Breaching the Royal Gatehouse",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:38:47Z"
+		}, {
+			"label":	"Severing the Master Neural Grid",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:38:52Z"
+		}, {
+			"label":	"Sovereign Vael's Final Ultimatum",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:38:55Z"
+		}, {
+			"label":	"Shattering the Neural Core Pylons",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:39:00Z"
+		}, {
+			"label":	"Empire-Wide Stand-Down",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:39:04Z"
+		}, {
+			"label":	"Final Showdown at the Neural Throne",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:39:09Z"
+		}, {
+			"label":	"All Fifteen Strongholds Liberated",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:39:13Z"
+		}, {
+			"label":	"Deep-Space Signal Beyond the Rim",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:39:18Z"
+		}, {
+			"label":	"Volume 22 Grand Finale",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:39:22Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Complete Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:39:26Z"
+		}, {
+			"label":	"Sovereign Vael's Neural Throne — Volume Finale Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:39:31Z"
+		}]
+}

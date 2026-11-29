@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Citadel of Echoes — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:56:51Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Deep-Space Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:56:56Z"
+		}, {
+			"label":	"Arrival at the Crystal Spire",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:57:00Z"
+		}, {
+			"label":	"Ambush in the Hall of Mirrors",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:57:04Z"
+		}, {
+			"label":	"The Hijacked Summit Signal",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:57:09Z"
+		}, {
+			"label":	"Echoing Crossfire in the Crystal Gallery",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:57:14Z"
+		}, {
+			"label":	"Shattering the Echo Amplifiers",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:57:17Z"
+		}, {
+			"label":	"Freeing the Citadel's True Defenders",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:57:22Z"
+		}, {
+			"label":	"Duel on the Spire Observatory",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:57:25Z"
+		}, {
+			"label":	"A True Alliance Forged",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:57:31Z"
+		}, {
+			"label":	"The Iron Armada Mobilizes",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:57:35Z"
+		}, {
+			"label":	"Part 6 Finale — Racing the Iron Armada",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:57:39Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Astral Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:57:43Z"
+		}, {
+			"label":	"Citadel of Echoes — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:57:47Z"
+		}]
+}

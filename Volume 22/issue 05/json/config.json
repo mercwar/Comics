@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Admiral Vexa's Carrier Bastion — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:18:45Z"
+		}, {
+			"label":	"AVIS-SEARCH & CL2 Skyport Traffic Control",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:18:49Z"
+		}, {
+			"label":	"Infiltrating the Neon Skyport Canyon",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:18:54Z"
+		}, {
+			"label":	"Firefight on the Rain-Slicked Transit Deck",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:18:59Z"
+		}, {
+			"label":	"Hijacking the Skyport Launch Grid",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:19:04Z"
+		}, {
+			"label":	"Admiral Vexa's Pincer Ambush",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:19:08Z"
+		}, {
+			"label":	"Disabling the Carrier Reactor Conduits",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:19:15Z"
+		}, {
+			"label":	"Securing the Skyport Fleet Network",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:19:19Z"
+		}, {
+			"label":	"Showdown on the Skyport Bridge",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:19:25Z"
+		}, {
+			"label":	"Stronghold Five Liberated",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:19:30Z"
+		}, {
+			"label":	"Target Six: Warden Drax's Undercity Reactor",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:19:35Z"
+		}, {
+			"label":	"Five Strongholds Fallen",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:19:39Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Metro Defense Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:19:44Z"
+		}, {
+			"label":	"Admiral Vexa's Carrier Bastion — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:19:49Z"
+		}]
+}

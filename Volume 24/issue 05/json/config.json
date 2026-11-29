@@ -1,0 +1,19 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Judgment at the Primordial Core — Volume 24 Finale Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T10:25:28Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tactical Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T10:25:33Z"
+		}, {
+			"label":	"Plunging into the Core Vortex",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T10:25:37Z"
+		}]
+}

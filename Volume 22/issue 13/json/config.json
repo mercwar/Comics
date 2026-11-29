@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Archon Vexon's Chrono-Tower — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:37:16Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tech Promo",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:37:20Z"
+		}, {
+			"label":	"Piercing the Phase-Distortion Perimeter",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:37:25Z"
+		}, {
+			"label":	"Firefight in the Pendulum Concourse",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:37:29Z"
+		}, {
+			"label":	"Syncing the Quantum Clock",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:37:33Z"
+		}, {
+			"label":	"Stasis Trap on the Chrono-Bridge",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:37:38Z"
+		}, {
+			"label":	"Overloading the Stasis Oscillators",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:37:43Z"
+		}, {
+			"label":	"Shutting Down the Tower Grid",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:37:47Z"
+		}, {
+			"label":	"Showdown on the Spire Dais",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:37:52Z"
+		}, {
+			"label":	"Stronghold Thirteen Liberated",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:37:57Z"
+		}, {
+			"label":	"Next Target: Citadel Fourteen",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:38:01Z"
+		}, {
+			"label":	"Thirteen Strongholds Fallen",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:38:05Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:38:10Z"
+		}, {
+			"label":	"Archon Vexon's Chrono-Tower — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:38:15Z"
+		}]
+}

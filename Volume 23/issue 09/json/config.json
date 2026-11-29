@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Fall of the Quarantine — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:59:46Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Deep-Space Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:59:50Z"
+		}, {
+			"label":	"Ascending the Star-Anvil Spire",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:59:54Z"
+		}, {
+			"label":	"Breaking the Royal Phalanx",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:59:59Z"
+		}, {
+			"label":	"Solon's Rift-Collapse Ultimatum",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T10:00:03Z"
+		}, {
+			"label":	"Shielding the Rift Shockwave",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T10:00:07Z"
+		}, {
+			"label":	"Anchoring the Star-Anvil Ring",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T10:00:12Z"
+		}, {
+			"label":	"Transmitting the Healing Sequence",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T10:00:16Z"
+		}, {
+			"label":	"Climactic Duel Atop the Star-Anvil",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T10:00:21Z"
+		}, {
+			"label":	"Igniting the Rift-Healer Beam",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T10:00:25Z"
+		}, {
+			"label":	"Solon's Surrender and Realization",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T10:00:29Z"
+		}, {
+			"label":	"Part 9 Finale — Onward to Dawn",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T10:00:33Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Astral Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T10:00:37Z"
+		}, {
+			"label":	"The Fall of the Quarantine — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T10:00:42Z"
+		}]
+}

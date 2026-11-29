@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Warden Vex's Glacial Fortress — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:31:49Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tech Promo",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:31:54Z"
+		}, {
+			"label":	"Breaching the Ice Canyon Sky-Bridge",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:31:58Z"
+		}, {
+			"label":	"Firefight on the Wet Chrome Concourse",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:32:03Z"
+		}, {
+			"label":	"Hacking the Sub-Zero Server Vault",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:32:08Z"
+		}, {
+			"label":	"Cryo-Lockdown on the High Bridge",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:32:12Z"
+		}, {
+			"label":	"Overloading the Cryo-Coolant Towers",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:32:17Z"
+		}, {
+			"label":	"Shutting Down the Fortress Grid",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:32:21Z"
+		}, {
+			"label":	"Showdown on the Spire Catwalk",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:32:26Z"
+		}, {
+			"label":	"Stronghold Ten Liberated — Double Digits",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:32:30Z"
+		}, {
+			"label":	"Next Target: Citadel Eleven",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:32:34Z"
+		}, {
+			"label":	"Ten Strongholds Fallen",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:32:38Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:32:43Z"
+		}, {
+			"label":	"Warden Vex's Glacial Fortress — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:32:47Z"
+		}]
+}

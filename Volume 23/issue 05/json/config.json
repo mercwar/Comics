@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Crucible of Stars — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:52:27Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Deep-Space Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:52:32Z"
+		}, {
+			"label":	"Flying into the Solar Storm",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:52:36Z"
+		}, {
+			"label":	"Assault on the Solar Concourse",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:52:41Z"
+		}, {
+			"label":	"Solon's Star-Collapse Protocol",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:52:44Z"
+		}, {
+			"label":	"Trapped by the Solar Siphon",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:52:48Z"
+		}, {
+			"label":	"Sacrifice at the Star-Anvil",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:52:52Z"
+		}, {
+			"label":	"Stabilizing the Slipstream",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:52:56Z"
+		}, {
+			"label":	"Duel on the Crucible Crown",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:53:01Z"
+		}, {
+			"label":	"The Crucible of Stars Saved",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:53:05Z"
+		}, {
+			"label":	"An Unexpected Peace Offer",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:53:09Z"
+		}, {
+			"label":	"Part 5 Finale — Midpoint Turning Point",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:53:13Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Astral Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:53:18Z"
+		}, {
+			"label":	"The Crucible of Stars — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:53:21Z"
+		}]
+}

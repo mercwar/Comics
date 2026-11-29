@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Commander Sylas's Sensor Relay — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:24:19Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tech Promo",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:24:24Z"
+		}, {
+			"label":	"Approach to the Orbital Array",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:24:28Z"
+		}, {
+			"label":	"Breaching the Dish Concourse",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:24:33Z"
+		}, {
+			"label":	"Remote Comm Handoff",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:24:37Z"
+		}, {
+			"label":	"Remote Standoff Over Radio",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:24:41Z"
+		}, {
+			"label":	"Disabling the Jamming Towers",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:24:46Z"
+		}, {
+			"label":	"Remote Garrison Surrender",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:24:51Z"
+		}, {
+			"label":	"Showdown at the Relay Dais",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:24:55Z"
+		}, {
+			"label":	"Stronghold Seven Liberated",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:24:59Z"
+		}, {
+			"label":	"Next Target: Citadel Eight",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:25:04Z"
+		}, {
+			"label":	"Seven Strongholds Fallen",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:25:08Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:25:13Z"
+		}, {
+			"label":	"Commander Sylas's Sensor Relay — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:25:18Z"
+		}]
+}

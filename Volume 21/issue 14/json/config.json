@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Dread-Forge Citadel of Draven — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T08:58:57Z"
+		}, {
+			"label":	"AVIS-DATALAKE-ENGINE & CYBORD Foundry Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T08:59:01Z"
+		}, {
+			"label":	"Breaching the Slag-Flak Perimeter",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T08:59:05Z"
+		}, {
+			"label":	"Storming the Drydock Bays",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T08:59:11Z"
+		}, {
+			"label":	"Slicing the Assembly Grid",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T08:59:16Z"
+		}, {
+			"label":	"Ambush of the Iron-Clad Wardens",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T08:59:21Z"
+		}, {
+			"label":	"Quenching the Star-Crucible",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T08:59:25Z"
+		}, {
+			"label":	"Reprogramming the Orbital Shipyard",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T08:59:30Z"
+		}, {
+			"label":	"Defeat of High General Draven",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T08:59:34Z"
+		}, {
+			"label":	"Stronghold Thirteen Liberated",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T08:59:38Z"
+		}, {
+			"label":	"Target Fourteen: The Aether-Vault Citadel",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T08:59:42Z"
+		}, {
+			"label":	"Thirteen Strongholds Fallen",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T08:59:47Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Foundry Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T08:59:51Z"
+		}, {
+			"label":	"The Dread-Forge Citadel of Draven — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T08:59:56Z"
+		}]
+}

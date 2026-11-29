@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Premiere Collector's Edition: The Neural Dominion of Sovereign Vael — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:10:00Z"
+		}, {
+			"label":	"AVIS-LOGIC-CORE & CBORG Collector's Tech Showcase",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:10:04Z"
+		}, {
+			"label":	"The Predictive Ambush Above New Aethelgard",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:10:08Z"
+		}, {
+			"label":	"Clash on the Sky-Spire Concourse",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:10:13Z"
+		}, {
+			"label":	"Cyber-Duel in the Neural Vault",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:10:17Z"
+		}, {
+			"label":	"Commander Kaelen's Containment Trap",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:10:21Z"
+		}, {
+			"label":	"Shattering the Predictive Grid",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:10:26Z"
+		}, {
+			"label":	"Seizing the Neural Command Core",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:10:30Z"
+		}, {
+			"label":	"Climax on the High Sky-Bridge",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:10:35Z"
+		}, {
+			"label":	"The First Neural Spire Liberated",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:10:39Z"
+		}, {
+			"label":	"Unmasking Sovereign Vael's War Council",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:10:44Z"
+		}, {
+			"label":	"A Historic Collector's Premiere",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:10:49Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Collector's Neural Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:10:54Z"
+		}, {
+			"label":	"Premiere Collector's Edition: The Neural Dominion of Sovereign Vael — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:10:58Z"
+		}]
+}

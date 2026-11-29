@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"General Corvus's Artillery Bastion — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:17:20Z"
+		}, {
+			"label":	"AVIS-SEARCH & CL2 Ballistic Trajectory Grid",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:17:24Z"
+		}, {
+			"label":	"Running the Railgun Gauntlet",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:17:30Z"
+		}, {
+			"label":	"Breaching the Munitions Concourse",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:17:34Z"
+		}, {
+			"label":	"Hijacking the Fire-Control Telemetry",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:17:39Z"
+		}, {
+			"label":	"General Corvus's Kinetic Shockwave Trap",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:17:43Z"
+		}, {
+			"label":	"Fusing the Electromagnetic Capacitors",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:17:47Z"
+		}, {
+			"label":	"Re-aiming the Orbital Defense Grid",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:17:53Z"
+		}, {
+			"label":	"Showdown at the Main Battery Dais",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:17:57Z"
+		}, {
+			"label":	"Stronghold Four Liberated",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:18:02Z"
+		}, {
+			"label":	"Target Five: Admiral Vexa's Carrier Bastion",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:18:06Z"
+		}, {
+			"label":	"Four Strongholds Fallen",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:18:12Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Ballistic Defense Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:18:16Z"
+		}, {
+			"label":	"General Corvus's Artillery Bastion — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:18:21Z"
+		}]
+}

@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Admiral Drake's Deep-Space Shipyard — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:29:36Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tech Promo",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:29:41Z"
+		}, {
+			"label":	"Running the Drydock Gantry",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:29:45Z"
+		}, {
+			"label":	"Boarding the Flagship Keel",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:29:49Z"
+		}, {
+			"label":	"Intercepted Naval Channel",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:29:55Z"
+		}, {
+			"label":	"Drake's Lockdown Threat",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:29:59Z"
+		}, {
+			"label":	"Severing the Launch Clamps",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:30:04Z"
+		}, {
+			"label":	"Grounding the Warships",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:30:08Z"
+		}, {
+			"label":	"Showdown on the Flagship Bridge",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:30:13Z"
+		}, {
+			"label":	"Stronghold Nine Liberated",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:30:17Z"
+		}, {
+			"label":	"Next Target: Citadel Ten",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:30:21Z"
+		}, {
+			"label":	"Nine Strongholds Fallen",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:30:26Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:30:30Z"
+		}, {
+			"label":	"Admiral Drake's Deep-Space Shipyard — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:30:34Z"
+		}]
+}

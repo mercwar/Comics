@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Dead Star of Aurora — Volume 24 Mature Premiere Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T10:17:55Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tactical Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T10:18:00Z"
+		}, {
+			"label":	"Entering the Dead Zone",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T10:18:05Z"
+		}, {
+			"label":	"Breaching the Extraction Deck",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T10:18:09Z"
+		}, {
+			"label":	"The Syndicate's Doomsday Ledger",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T10:18:13Z"
+		}, {
+			"label":	"Collapse in the Reactor Shaft",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T10:18:18Z"
+		}, {
+			"label":	"Cutting Out of the Wreckage",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T10:18:23Z"
+		}, {
+			"label":	"Tracing the Ion Wake",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T10:18:27Z"
+		}, {
+			"label":	"Ambushing the Rear Guard",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T10:18:31Z"
+		}, {
+			"label":	"Memorial for a Frozen World",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T10:18:36Z"
+		}, {
+			"label":	"Next Extraction Target: The Abyssal Trench",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T10:18:41Z"
+		}, {
+			"label":	"Part 1 Finale — Into the Abyss",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T10:18:45Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tactical Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T10:18:50Z"
+		}, {
+			"label":	"The Dead Star of Aurora — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T10:18:54Z"
+		}]
+}

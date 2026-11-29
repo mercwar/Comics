@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Prelate Nyx's Neon Spire — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:34:28Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tech Promo",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:34:32Z"
+		}, {
+			"label":	"Diving Through the Neon Sky-Lanes",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:34:36Z"
+		}, {
+			"label":	"Ambush on the Rain-Slicked Sky-Bridge",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:34:41Z"
+		}, {
+			"label":	"Breaking the Spire Firewall",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:34:45Z"
+		}, {
+			"label":	"Laser Grid Trap in the Atrium",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:34:49Z"
+		}, {
+			"label":	"Overloading the Prism Relays",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:34:54Z"
+		}, {
+			"label":	"Broadcasting the Citywide Cease-Fire",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:35:00Z"
+		}, {
+			"label":	"Showdown on the Rain-Drenched Spire Roof",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:35:05Z"
+		}, {
+			"label":	"Stronghold Eleven Liberated",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:35:10Z"
+		}, {
+			"label":	"Next Target: Citadel Twelve",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:35:14Z"
+		}, {
+			"label":	"Eleven Strongholds Fallen",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:35:18Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:35:23Z"
+		}, {
+			"label":	"Prelate Nyx's Neon Spire — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:35:27Z"
+		}]
+}

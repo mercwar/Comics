@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Blood in the Abyssal Trench — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T10:19:40Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tactical Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T10:19:44Z"
+		}, {
+			"label":	"Descent into the Midnight Zone",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T10:19:48Z"
+		}, {
+			"label":	"Caged Colonists in the Bilge",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T10:19:52Z"
+		}, {
+			"label":	"Vespera's Cold Calculus",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T10:19:57Z"
+		}, {
+			"label":	"Crushing Depth in the Flood-Tunnel",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T10:20:02Z"
+		}, {
+			"label":	"Sealing the Borehole",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T10:20:06Z"
+		}, {
+			"label":	"Evacuating the Survivors",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T10:20:11Z"
+		}, {
+			"label":	"Brutal Duel on the Sinking Rig",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T10:20:16Z"
+		}, {
+			"label":	"Surfacing Through the Storm",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T10:20:20Z"
+		}, {
+			"label":	"The Volcanic Foundry",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T10:20:24Z"
+		}, {
+			"label":	"Part 2 Finale — Into the Fire",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T10:20:29Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tactical Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T10:20:34Z"
+		}, {
+			"label":	"Blood in the Abyssal Trench — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T10:20:39Z"
+		}]
+}

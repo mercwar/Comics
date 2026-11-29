@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Iron Leviathan — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T10:23:04Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tactical Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T10:23:08Z"
+		}, {
+			"label":	"Hard Docking in the Radiation Storm",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T10:23:12Z"
+		}, {
+			"label":	"Deck-by-Deck Alleyway Slaughter",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T10:23:17Z"
+		}, {
+			"label":	"Critical Mass Countdown",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T10:23:21Z"
+		}, {
+			"label":	"Radiation Vent Lockdown",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T10:23:26Z"
+		}, {
+			"label":	"Melting the Blast Bulkhead",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T10:23:31Z"
+		}, {
+			"label":	"Severing the Dreadnought's Engines",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T10:23:35Z"
+		}, {
+			"label":	"Brutal Duel Outside the Warhead Bay",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T10:23:40Z"
+		}, {
+			"label":	"The Iron Leviathan Secured",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T10:23:44Z"
+		}, {
+			"label":	"Vespera Enters the Primordial Core",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T10:23:48Z"
+		}, {
+			"label":	"Part 4 Finale — Final Drop into the Core",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T10:23:53Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tactical Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T10:23:58Z"
+		}, {
+			"label":	"The Iron Leviathan — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T10:24:02Z"
+		}]
+}

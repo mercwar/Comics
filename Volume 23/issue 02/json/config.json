@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Forge-Lord Varkas's Star-Foundry — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:44:12Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Deep-Space Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:44:17Z"
+		}, {
+			"label":	"Approaching the Solar Crucible",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:44:21Z"
+		}, {
+			"label":	"Holding the Smelter Concourse",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:44:26Z"
+		}, {
+			"label":	"Varkas's Grim Warning",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:44:31Z"
+		}, {
+			"label":	"Overload on the Crucible Bridge",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:44:35Z"
+		}, {
+			"label":	"Balancing the Star-Crucible",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:44:40Z"
+		}, {
+			"label":	"Proof of Good Faith",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:44:44Z"
+		}, {
+			"label":	"Truce on the Smelter Dais",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:44:48Z"
+		}, {
+			"label":	"The Star-Foundry Reinforced",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:44:53Z"
+		}, {
+			"label":	"Coordinates to the Sunken Archive",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:44:57Z"
+		}, {
+			"label":	"Part 2 Finale — Onward to the Sunken Archive",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:45:02Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Astral Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:45:06Z"
+		}, {
+			"label":	"Forge-Lord Varkas's Star-Foundry — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:45:11Z"
+		}]
+}

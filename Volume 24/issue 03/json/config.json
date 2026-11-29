@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Ashes of the Caldera — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T10:21:34Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tactical Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T10:21:38Z"
+		}, {
+			"label":	"Descending into the Ash Cloud",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T10:21:43Z"
+		}, {
+			"label":	"Ambush in the Smelter Gallery",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T10:21:48Z"
+		}, {
+			"label":	"Vespera's Tectonic Scorched-Earth Order",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T10:21:53Z"
+		}, {
+			"label":	"Holding Back the Magma Surge",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T10:21:58Z"
+		}, {
+			"label":	"Redirecting the Volcanic Eruption",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T10:22:03Z"
+		}, {
+			"label":	"Vespera Lifts Off with the Warhead",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T10:22:07Z"
+		}, {
+			"label":	"Brutal Clash on the Ash Bridge",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T10:22:12Z"
+		}, {
+			"label":	"Rising from the Burning Caldera",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T10:22:17Z"
+		}, {
+			"label":	"The Iron Leviathan Enters the Storm",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T10:22:21Z"
+		}, {
+			"label":	"Part 3 Finale — Boarding Run Ahead",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T10:22:25Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tactical Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T10:22:29Z"
+		}, {
+			"label":	"Ashes of the Caldera — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T10:22:34Z"
+		}]
+}

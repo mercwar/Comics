@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Heart of the Anvil — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:58:09Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Deep-Space Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:58:14Z"
+		}, {
+			"label":	"Dropping into the Astral Forge",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:58:17Z"
+		}, {
+			"label":	"Holding the Inner Breach",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:58:21Z"
+		}, {
+			"label":	"Rewriting the Master Lattice",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:58:25Z"
+		}, {
+			"label":	"Solon's Thermal Purge Trap",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:58:29Z"
+		}, {
+			"label":	"Venting the Thermal Surge",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:58:33Z"
+		}, {
+			"label":	"The First Light Lattice Restored",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:58:38Z"
+		}, {
+			"label":	"Duel at the Anvil Lift",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:58:42Z"
+		}, {
+			"label":	"The Astral Forge Awakens in Gold",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:58:46Z"
+		}, {
+			"label":	"Solon's Final Stand",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:58:52Z"
+		}, {
+			"label":	"Part 8 Finale — Before the Star-Anvil Throne",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:58:56Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Astral Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:59:00Z"
+		}, {
+			"label":	"The Heart of the Anvil — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:59:04Z"
+		}]
+}

@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Director Vance's Logic Citadel — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:14:14Z"
+		}, {
+			"label":	"AVIS-SEARCH & CL2 Tactical Target Lock",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:14:19Z"
+		}, {
+			"label":	"Descent into the Subterranean Logic Spire",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:14:23Z"
+		}, {
+			"label":	"The Holographic Doppelganger Trap",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:14:28Z"
+		}, {
+			"label":	"Truce with the Defector Analysts",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:14:32Z"
+		}, {
+			"label":	"Director Vance's Predictive Maze",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:14:37Z"
+		}, {
+			"label":	"Purging the Simulation Matrix",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:14:41Z"
+		}, {
+			"label":	"Unified IFF Network Online",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:14:46Z"
+		}, {
+			"label":	"Climax at the Quantum Dais",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:14:51Z"
+		}, {
+			"label":	"Stronghold Three Liberated in Peace",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:14:56Z"
+		}, {
+			"label":	"Intel from the New Allies",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:15:00Z"
+		}, {
+			"label":	"Three Strongholds Fallen",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:15:04Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG IFF Coalition Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:15:09Z"
+		}, {
+			"label":	"Director Vance's Logic Citadel — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:15:13Z"
+		}]
+}

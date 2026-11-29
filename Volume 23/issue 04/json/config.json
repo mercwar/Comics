@@ -1,0 +1,23 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Rift Watchers — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:48:01Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Deep-Space Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:48:05Z"
+		}, {
+			"label":	"Breaking the Orbital Blockade",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:48:10Z"
+		}, {
+			"label":	"Holding the Outpost Airlock",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:48:14Z"
+		}]
+}

@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Strategist Lyra's Orbital Interceptor Bastion — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:12:25Z"
+		}, {
+			"label":	"AVIS-SEARCH & CYBORD Dual-Pane Radar Predictor",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:12:30Z"
+		}, {
+			"label":	"The Crossfire Feint in High Orbit",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:12:35Z"
+		}, {
+			"label":	"Zero-G Hangar Ambush",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:12:40Z"
+		}, {
+			"label":	"Outsmarting the Telemetry Ghost-Net",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:12:44Z"
+		}, {
+			"label":	"The Magnetic Tether Trap",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:12:49Z"
+		}, {
+			"label":	"Severing the Orbital Catapults",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:12:53Z"
+		}, {
+			"label":	"Hijacking the Orbital Flight Grid",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:12:58Z"
+		}, {
+			"label":	"Climax on the Observation Bridge",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:13:02Z"
+		}, {
+			"label":	"Stronghold Two Liberated",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:13:08Z"
+		}, {
+			"label":	"Tracking Director Vance's Logic Citadel",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:13:13Z"
+		}, {
+			"label":	"Two Strongholds Fallen",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:13:17Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Dual-Pane IFF Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:13:22Z"
+		}, {
+			"label":	"Strategist Lyra's Orbital Interceptor Bastion — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:13:26Z"
+		}]
+}

@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Dawn of the First Light — Volume 23 Finale Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T10:01:23Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Astral Complete Suite",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T10:01:27Z"
+		}, {
+			"label":	"First Light Across the Outer Rim",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T10:01:33Z"
+		}, {
+			"label":	"Lowering the Ancient Weapons",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T10:01:37Z"
+		}, {
+			"label":	"The New Architect Council",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T10:01:41Z"
+		}, {
+			"label":	"Solon's Redemption",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T10:01:44Z"
+		}, {
+			"label":	"Re-Igniting the Beacon of Harmony",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T10:01:50Z"
+		}, {
+			"label":	"Reuniting the Outer Rim Families",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T10:01:54Z"
+		}, {
+			"label":	"A Pledge Between Champions",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T10:01:58Z"
+		}, {
+			"label":	"The Twin-Galaxy Bridge",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T10:02:01Z"
+		}, {
+			"label":	"Echoes from the Deep Core",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T10:02:05Z"
+		}, {
+			"label":	"Volume 23 Grand Finale",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T10:02:09Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Complete Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T10:02:14Z"
+		}, {
+			"label":	"Dawn of the First Light — Volume 23 Finale Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T10:02:19Z"
+		}]
+}

@@ -1,0 +1,63 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Inquisitor Malak's Gravity Core — Cover",
+			"src":	"front_cover.jpg",
+			"created":	"2026-11-29T09:35:57Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Tech Promo",
+			"src":	"front_insert.jpg",
+			"created":	"2026-11-29T09:36:01Z"
+		}, {
+			"label":	"Breaching the Gravity Well",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-29T09:36:07Z"
+		}, {
+			"label":	"Firefight on the Mag-Boot Deck",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-29T09:36:11Z"
+		}, {
+			"label":	"Bypassing the Singularity Locks",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-29T09:36:16Z"
+		}, {
+			"label":	"Gravity Surge on the Core Catwalk",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-29T09:36:20Z"
+		}, {
+			"label":	"Shattering the Gravity Generators",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-29T09:36:25Z"
+		}, {
+			"label":	"Stabilizing the Singularity Grid",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-29T09:36:30Z"
+		}, {
+			"label":	"Showdown at the Event Horizon Dais",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-29T09:36:34Z"
+		}, {
+			"label":	"Stronghold Twelve Liberated",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-29T09:36:38Z"
+		}, {
+			"label":	"Next Target: Citadel Thirteen",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-29T09:36:42Z"
+		}, {
+			"label":	"Twelve Strongholds Fallen",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-29T09:36:47Z"
+		}, {
+			"label":	"AVIS Logic Core & CBORG Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-29T09:36:51Z"
+		}, {
+			"label":	"Inquisitor Malak's Gravity Core — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-29T09:36:55Z"
+		}]
+}
