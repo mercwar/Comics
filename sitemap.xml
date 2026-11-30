@@ -1,52 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/images/page-08.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/images/toc.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/images/page-06.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/images/page-09.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/images/page-10.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/images/back-cover.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/images/page-04.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/images/page-05.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/images/page-02.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/images/page-01.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/images/cover.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/images/ad-mercwar.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/images/page-03.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/images/page-07.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/json/config.json</loc>
-  </url>
-  <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%2001/script.md</loc>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page-08.jpg</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page_01.jpg</loc>
@@ -55,7 +10,19 @@
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page_03.jpg</loc>
   </url>
   <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/toc.jpg</loc>
+  </url>
+  <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page_05.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page-06.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page-09.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page-10.jpg</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page_02.jpg</loc>
@@ -64,10 +31,34 @@
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/back_cover.jpg</loc>
   </url>
   <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/back-cover.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page-04.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page-05.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page-02.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page-01.jpg</loc>
+  </url>
+  <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/cover.jpg</loc>
   </url>
   <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/ad-mercwar.jpg</loc>
+  </url>
+  <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page_04.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page-03.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/images/page-07.jpg</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%201/json/config.json</loc>
@@ -157,13 +148,28 @@
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%205/script.md</loc>
   </url>
   <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page-08.jpg</loc>
+  </url>
+  <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page_01.jpg</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page_03.jpg</loc>
   </url>
   <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/toc.jpg</loc>
+  </url>
+  <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page_05.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page-06.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page-09.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page-10.jpg</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page_02.jpg</loc>
@@ -172,10 +178,34 @@
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/back_cover.jpg</loc>
   </url>
   <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/back-cover.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page-04.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page-05.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page-02.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page-01.jpg</loc>
+  </url>
+  <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/cover.jpg</loc>
   </url>
   <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/ad-mercwar.jpg</loc>
+  </url>
+  <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page_04.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page-03.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/images/page-07.jpg</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2013/issue%202/json/config.json</loc>
