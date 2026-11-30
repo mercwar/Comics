@@ -1,35 +1,63 @@
 {
-	"volume":	0,
-	"issue":	"",
-	"title":	"",
-	"subtitle":	"",
+	"volume":	13,
+	"issue":	"02",
+	"title":	"The Quasar Uplink",
+	"subtitle":	"Deep-Space Relay & Sentinel Audit",
 	"pages":	[{
-			"label":	"Trials of the Eclipse",
+			"label":	"Front Cover — The Quasar Uplink",
 			"src":	"cover.jpg",
-			"created":	"2026-11-15T06:55:23Z"
+			"created":	"2026-11-15T15:43:12Z"
 		}, {
-			"label":	"The Astrolabe Trap",
-			"src":	"page_01.jpg",
-			"created":	"2026-11-15T06:55:26Z"
+			"label":	"Table of Contents",
+			"src":	"toc.jpg",
+			"created":	"2026-11-15T15:43:18Z"
 		}, {
-			"label":	"Awakening the Eclipse Sentinels",
-			"src":	"page_02.jpg",
-			"created":	"2026-11-15T06:55:32Z"
+			"label":	"Quasar Beacon Signal",
+			"src":	"page-01.jpg",
+			"created":	"2026-11-15T15:43:24Z"
 		}, {
-			"label":	"Harmonic Resonance",
-			"src":	"page_03.jpg",
-			"created":	"2026-11-15T06:55:36Z"
+			"label":	"Dark-Com-2 Intercept",
+			"src":	"page-02.jpg",
+			"created":	"2026-11-15T15:43:28Z"
 		}, {
-			"label":	"Blade of Solar Fire",
-			"src":	"page_04.jpg",
-			"created":	"2026-11-15T06:55:40Z"
+			"label":	"Sentinel Trace Directive",
+			"src":	"page-03.jpg",
+			"created":	"2026-11-15T15:43:32Z"
 		}, {
-			"label":	"The Rift Opens",
-			"src":	"page_05.jpg",
-			"created":	"2026-11-15T06:55:43Z"
+			"label":	"dc2sql Archive Vault",
+			"src":	"page-04.jpg",
+			"created":	"2026-11-15T15:43:36Z"
 		}, {
-			"label":	"Next Issue Preview",
-			"src":	"back_cover.jpg",
-			"created":	"2026-11-15T06:55:48Z"
+			"label":	"Orbital Relay Defense",
+			"src":	"page-05.jpg",
+			"created":	"2026-11-15T15:43:42Z"
+		}, {
+			"label":	"Solar-Plasma Barrage",
+			"src":	"page-06.jpg",
+			"created":	"2026-11-15T15:43:47Z"
+		}, {
+			"label":	"Dark Sector Jamming Field",
+			"src":	"page-07.jpg",
+			"created":	"2026-11-15T15:43:54Z"
+		}, {
+			"label":	"Quasar Core Alignment",
+			"src":	"page-08.jpg",
+			"created":	"2026-11-15T15:43:58Z"
+		}, {
+			"label":	"Sentinel Uplink Verified",
+			"src":	"page-09.jpg",
+			"created":	"2026-11-15T15:44:07Z"
+		}, {
+			"label":	"Constellation Telemetry Lock",
+			"src":	"page-10.jpg",
+			"created":	"2026-11-15T15:44:14Z"
+		}, {
+			"label":	"Mercwar AI Portal Advertisement",
+			"src":	"ad-mercwar.jpg",
+			"created":	"2026-11-15T15:44:20Z"
+		}, {
+			"label":	"Back Cover — Mercwar Comics",
+			"src":	"back-cover.jpg",
+			"created":	"2026-11-15T15:44:25Z"
 		}]
 }
