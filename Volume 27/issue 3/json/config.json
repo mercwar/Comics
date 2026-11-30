@@ -1,0 +1,23 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Relay Rings Restored",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T20:02:56Z"
+		}, {
+			"label":	"Bridging the Sister Constellation",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T20:03:00Z"
+		}, {
+			"label":	"Sentinel Aegis & Quasar Swarm-Router Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T20:03:08Z"
+		}, {
+			"label":	"Swarm of the Void-Harvesters — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T20:03:14Z"
+		}]
+}
