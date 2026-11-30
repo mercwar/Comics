@@ -1,35 +1,78 @@
 {
-	"volume":	0,
-	"issue":	"",
-	"title":	"",
-	"subtitle":	"",
-	"pages":	[{
-			"label":	"Wrath of the Star-Devourer",
-			"src":	"cover.jpg",
-			"created":	"2026-11-15T06:56:40Z"
-		}, {
-			"label":	"Leviathan of the Abyss",
-			"src":	"page_01.jpg",
-			"created":	"2026-11-15T06:56:46Z"
-		}, {
-			"label":	"Fire and Absolute Zero",
-			"src":	"page_02.jpg",
-			"created":	"2026-11-15T06:56:52Z"
-		}, {
-			"label":	"Wings Against the Void",
-			"src":	"page_03.jpg",
-			"created":	"2026-11-15T06:56:58Z"
-		}, {
-			"label":	"The Astrolabe Convergence",
-			"src":	"page_04.jpg",
-			"created":	"2026-11-15T06:57:02Z"
-		}, {
-			"label":	"Ascension of the Star-Knight",
-			"src":	"page_05.jpg",
-			"created":	"2026-11-15T06:57:08Z"
-		}, {
-			"label":	"Next Issue Preview",
-			"src":	"back_cover.jpg",
-			"created":	"2026-11-15T06:57:13Z"
-		}]
+  "volume": 13,
+  "issue": "01",
+  "title": "Frozen Moons of the Outer Rim",
+  "subtitle": "The Firegem War Continues",
+  "pages": [
+    {
+      "label": "Front Cover — Frozen Moons of the Outer Rim",
+      "src": "cover.jpg",
+      "created": "2026-11-15T16:04:04Z"
+    },
+    {
+      "label": "Table of Contents",
+      "src": "toc.jpg",
+      "created": "2026-11-15T16:04:10Z"
+    },
+    {
+      "label": "Page 01 — Outer Rim Recon",
+      "src": "page-01.jpg",
+      "created": "2026-11-15T16:04:16Z"
+    },
+    {
+      "label": "Page 02 — Stargate Surge",
+      "src": "page-02.jpg",
+      "created": "2026-11-15T16:04:21Z"
+    },
+    {
+      "label": "Page 03 — Orbital Bombardment",
+      "src": "page-03.jpg",
+      "created": "2026-11-15T16:04:28Z"
+    },
+    {
+      "label": "Page 04 — Solar-Plasma Counterstrike",
+      "src": "page-04.jpg",
+      "created": "2026-11-15T16:04:38Z"
+    },
+    {
+      "label": "Page 05 — Cybernetic Angels Arrive",
+      "src": "page-05.jpg",
+      "created": "2026-11-15T16:04:45Z"
+    },
+    {
+      "label": "Page 06 — Hard-Light Aerial Strike",
+      "src": "page-06.jpg",
+      "created": "2026-11-15T16:04:51Z"
+    },
+    {
+      "label": "Page 07 — Sub-Zero Breach",
+      "src": "page-07.jpg",
+      "created": "2026-11-15T16:04:58Z"
+    },
+    {
+      "label": "Page 08 — Cryo-Core Showdown",
+      "src": "page-08.jpg",
+      "created": "2026-11-15T16:05:05Z"
+    },
+    {
+      "label": "Page 09 — Firegem Resonance",
+      "src": "page-09.jpg",
+      "created": "2026-11-15T16:05:12Z"
+    },
+    {
+      "label": "Page 10 — Dawn Over the Frozen Moons",
+      "src": "page-10.jpg",
+      "created": "2026-11-15T16:05:19Z"
+    },
+    {
+      "label": "Back Insert — Mercwar AI Suite",
+      "src": "back-insert.jpg",
+      "created": "2026-11-15T16:05:25Z"
+    },
+    {
+      "label": "Back Cover — Frozen Moons of the Outer Rim",
+      "src": "back-cover.jpg",
+      "created": "2026-11-15T16:05:31Z"
+    }
+  ]
 }
