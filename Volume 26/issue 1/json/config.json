@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Threshold of the Origin Engine",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:24:13Z"
+		}, {
+			"label":	"Crossing the Accretion Barrier",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:24:19Z"
+		}, {
+			"label":	"Rival Arrivals at the Forge",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:24:23Z"
+		}, {
+			"label":	"Landing on the Ancient Causeway",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:24:30Z"
+		}, {
+			"label":	"Perimeter of Titans",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:24:33Z"
+		}, {
+			"label":	"Breaching the Northern Pylon",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:24:37Z"
+		}, {
+			"label":	"Wings Over the Singularity",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:24:42Z"
+		}, {
+			"label":	"The Automated Defense Grid",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:24:46Z"
+		}, {
+			"label":	"Awakening of Solon-Vex",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:24:53Z"
+		}, {
+			"label":	"The Resonance of Fifty-Seven Worlds",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:24:58Z"
+		}, {
+			"label":	"The Trial Begins",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:25:04Z"
+		}, {
+			"label":	"Mercwar AI Core & Eclipse Multi-World Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:25:09Z"
+		}, {
+			"label":	"Threshold of the Origin Engine — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:25:13Z"
+		}]
+}

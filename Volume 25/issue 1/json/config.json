@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Sovereign Kernel",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:07:10Z"
+		}, {
+			"label":	"Ignition of the Sovereign Kernel",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:07:15Z"
+		}, {
+			"label":	"The Fifty-Six Node Heartbeat",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:07:21Z"
+		}, {
+			"label":	"Echoes from Sector Zero",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:07:26Z"
+		}, {
+			"label":	"Perimeter Readiness",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:07:30Z"
+		}, {
+			"label":	"Cryo-Core Stabilization",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:07:34Z"
+		}, {
+			"label":	"Blessing of the Constellation",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:07:38Z"
+		}, {
+			"label":	"Opening the Event Horizon",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:07:45Z"
+		}, {
+			"label":	"Hyperspace Hex-Stream",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:07:52Z"
+		}, {
+			"label":	"Arrival at the Neon Abyss",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:07:56Z"
+		}, {
+			"label":	"Shadow of the Null-Collective",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:07:59Z"
+		}, {
+			"label":	"CYBORD & AVIS-DATALAKE Sovereign Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:08:04Z"
+		}, {
+			"label":	"The Sovereign Kernel — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:08:08Z"
+		}]
+}

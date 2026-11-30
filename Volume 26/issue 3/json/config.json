@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Forge of the First Stargates",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:27:37Z"
+		}, {
+			"label":	"The Primordial Blueprint Matrix",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:27:43Z"
+		}, {
+			"label":	"Tug of War in the Source Code",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:27:48Z"
+		}, {
+			"label":	"Decoding the Ringworld Kernel",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:27:54Z"
+		}, {
+			"label":	"Shielding the Blueprint Spire",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:27:58Z"
+		}, {
+			"label":	"Dreadnoughts in the Accretion Disk",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:28:07Z"
+		}, {
+			"label":	"Purging the Northern Injection",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:28:11Z"
+		}, {
+			"label":	"The Galaxy-Wide Starmap",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:28:15Z"
+		}, {
+			"label":	"Assault on the Accretion Pylons",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:28:19Z"
+		}, {
+			"label":	"Blueprint Chamber Secured",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:28:26Z"
+		}, {
+			"label":	"Clash at the Accretion Edge",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:28:32Z"
+		}, {
+			"label":	"CYBORD Runtime & Stargate Registry Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:28:36Z"
+		}, {
+			"label":	"Forge of the First Stargates — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:28:40Z"
+		}]
+}

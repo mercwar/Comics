@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Valkyries of the Quasar",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:16:17Z"
+		}, {
+			"label":	"Descent of the Valkyries",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:16:21Z"
+		}, {
+			"label":	"Blockade at the Bridge",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:16:25Z"
+		}, {
+			"label":	"Celestial Lance Surge",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:16:32Z"
+		}, {
+			"label":	"Pathway Opened",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:16:41Z"
+		}, {
+			"label":	"The Architect's Countermeasure",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:16:45Z"
+		}, {
+			"label":	"Breaking the Gravity Well",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:16:51Z"
+		}, {
+			"label":	"Duel on the Accretion Bridge",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:16:54Z"
+		}, {
+			"label":	"Breaching the Obsidian Gate",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:17:01Z"
+		}, {
+			"label":	"Triumph of the Wings",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:17:05Z"
+		}, {
+			"label":	"The Infinite Pillars",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:17:09Z"
+		}, {
+			"label":	"Quasar & Constellation Gateway Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:17:13Z"
+		}, {
+			"label":	"Valkyries of the Quasar — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:17:18Z"
+		}]
+}

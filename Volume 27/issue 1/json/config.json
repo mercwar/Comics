@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Crossing the Cosmic Void",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:37:24Z"
+		}, {
+			"label":	"Igniting the Intergalactic Bridge",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:37:27Z"
+		}, {
+			"label":	"Signals Across the Void",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:37:32Z"
+		}, {
+			"label":	"Emergence at Aether-Prime",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:37:36Z"
+		}, {
+			"label":	"Valkyries of the Sister Galaxy",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:37:40Z"
+		}, {
+			"label":	"The Inquisitor's Shock",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:37:45Z"
+		}, {
+			"label":	"Archon of Aether-Prime",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:37:54Z"
+		}, {
+			"label":	"The Sister Constellation",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:37:58Z"
+		}, {
+			"label":	"Dark-Matter Siphon Surge",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:38:02Z"
+		}, {
+			"label":	"Dual-Galaxy Resonance",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:38:11Z"
+		}, {
+			"label":	"United Across the Void",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:38:14Z"
+		}, {
+			"label":	"Stargate Intergalactic & AVIS-DATALAKE Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:38:18Z"
+		}, {
+			"label":	"Crossing the Cosmic Void — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:38:23Z"
+		}]
+}

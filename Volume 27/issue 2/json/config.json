@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Citadel of Aether-Prime",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:38:32Z"
+		}, {
+			"label":	"Spires of Pearl and Turquoise",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:38:40Z"
+		}, {
+			"label":	"The Blockade of Forty-Two Worlds",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:38:46Z"
+		}, {
+			"label":	"Two Archivists, One Memory",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:38:53Z"
+		}, {
+			"label":	"Telemetry of the Sister Constellation",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:38:56Z"
+		}, {
+			"label":	"The Inquisitor's Armada Advances",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:39:00Z"
+		}, {
+			"label":	"Hard-Light Glaives and Sonic Blades",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:39:04Z"
+		}, {
+			"label":	"Reinforcing the Relay Pylons",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:39:08Z"
+		}, {
+			"label":	"Valkyries Ascend to Orbit",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:39:11Z"
+		}, {
+			"label":	"Aegis of Two Galaxies",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:39:18Z"
+		}, {
+			"label":	"Collision in the Andromeda Sky",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:39:26Z"
+		}, {
+			"label":	"Cyborg Station & Sister Constellation Hub",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:39:31Z"
+		}, {
+			"label":	"Citadel of Aether-Prime — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:39:35Z"
+		}]
+}

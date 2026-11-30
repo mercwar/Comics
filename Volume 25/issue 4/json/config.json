@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Citadel of the Star-Eaters",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:12:52Z"
+		}, {
+			"label":	"Breaching the Orbital Rings",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:12:57Z"
+		}, {
+			"label":	"The Star-Eater Ultimatum",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:13:02Z"
+		}, {
+			"label":	"Titans of the Vanguard",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:13:06Z"
+		}, {
+			"label":	"Breaching the Citadel Hull",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:13:10Z"
+		}, {
+			"label":	"Ambush in the Conduit",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:13:14Z"
+		}, {
+			"label":	"Resonance and Sub-Zero",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:13:19Z"
+		}, {
+			"label":	"Discovery of the Siphon Grid",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:13:22Z"
+		}, {
+			"label":	"Reinforcements Incoming",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:13:27Z"
+		}, {
+			"label":	"Securing the Relay Spire",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:13:31Z"
+		}, {
+			"label":	"Call to the Valkyries",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:13:38Z"
+		}, {
+			"label":	"Cyborg Station & NEXUS Datalake Sync",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:13:44Z"
+		}, {
+			"label":	"Citadel of the Star-Eaters — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:13:48Z"
+		}]
+}

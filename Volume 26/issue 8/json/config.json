@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Fifty-Seven Node Resonance",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:32:56Z"
+		}, {
+			"label":	"Symmetry of Fifty-Seven Stars",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:33:03Z"
+		}, {
+			"label":	"Overload at the Origin Crown",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:33:07Z"
+		}, {
+			"label":	"Bastion Around the Console",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:33:11Z"
+		}, {
+			"label":	"Harmonic Tuning of the Stars",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:33:15Z"
+		}, {
+			"label":	"Strike on the Crown Flank",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:33:19Z"
+		}, {
+			"label":	"Celestial Halberd Clash",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:33:25Z"
+		}, {
+			"label":	"Thermal Shield at the Base",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:33:35Z"
+		}, {
+			"label":	"Shattering the Distortion Matrix",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:33:39Z"
+		}, {
+			"label":	"Harmony of the Ringworld",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:33:44Z"
+		}, {
+			"label":	"Threshold of the Inner Forge",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:33:49Z"
+		}, {
+			"label":	"Cyborg Project Explorer & AVIS-SEARCH Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:33:53Z"
+		}, {
+			"label":	"The Fifty-Seven Node Resonance — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:34:00Z"
+		}]
+}

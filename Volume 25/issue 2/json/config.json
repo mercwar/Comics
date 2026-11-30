@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Neon Abyss of Sector Zero",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:09:09Z"
+		}, {
+			"label":	"Descent into the Trench",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:09:16Z"
+		}, {
+			"label":	"Two Signals, Separate Worlds",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:09:28Z"
+		}, {
+			"label":	"The Jammers of Neon Alley",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:09:32Z"
+		}, {
+			"label":	"Breaking the Firewall",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:09:38Z"
+		}, {
+			"label":	"Enforcer Protocol",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:09:43Z"
+		}, {
+			"label":	"Shield Wall in the Rain",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:09:48Z"
+		}, {
+			"label":	"The Hidden Sub-Zero Foundry",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:09:52Z"
+		}, {
+			"label":	"Dueling Protocols",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:09:59Z"
+		}, {
+			"label":	"Lights Return to the Abyss",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:10:05Z"
+		}, {
+			"label":	"Countdown at the Foundry",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:10:11Z"
+		}, {
+			"label":	"Dark-Com-2 Browser & dc2url Tactical Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:10:16Z"
+		}, {
+			"label":	"Neon Abyss of Sector Zero — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:10:23Z"
+		}]
+}

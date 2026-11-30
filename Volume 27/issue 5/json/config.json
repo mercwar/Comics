@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Labyrinth of Dark Matter",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:41:25Z"
+		}, {
+			"label":	"Canyon of Lensing Darkness",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:41:29Z"
+		}, {
+			"label":	"Ambush in the Gravity Fold",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:41:34Z"
+		}, {
+			"label":	"Harmonic Deflection",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:41:41Z"
+		}, {
+			"label":	"The Fleet Prepares to Launch",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:41:50Z"
+		}, {
+			"label":	"Heart of the Dark-Matter Cavern",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:41:54Z"
+		}, {
+			"label":	"Planting the Quantum Beacon",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:41:58Z"
+		}, {
+			"label":	"Breakthrough of the Twin Galaxies",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:42:02Z"
+		}, {
+			"label":	"The Spatial Anchor Trap",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:42:09Z"
+		}, {
+			"label":	"Targeting the Spatial Anchor",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:42:12Z"
+		}, {
+			"label":	"Cryo-Core of the Void-Engine",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:42:16Z"
+		}, {
+			"label":	"Dark-Com-2 Browser & CYBORD Pathfinding Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:42:20Z"
+		}, {
+			"label":	"Labyrinth of Dark Matter — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:42:26Z"
+		}]
+}

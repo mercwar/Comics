@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Ghost in the Hex-Stream",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:11:26Z"
+		}, {
+			"label":	"Into the Frozen Core",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:11:32Z"
+		}, {
+			"label":	"Awakening the Hex-Wraith",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:11:39Z"
+		}, {
+			"label":	"Topside Reinforcement",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:11:42Z"
+		}, {
+			"label":	"Cryo-Wall Containment",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:11:48Z"
+		}, {
+			"label":	"The Architect's Gambit",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:11:52Z"
+		}, {
+			"label":	"The CBOR Purge Protocol",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:11:59Z"
+		}, {
+			"label":	"Shattering the Wireframe",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:12:05Z"
+		}, {
+			"label":	"Severing the Siphon Link",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:12:11Z"
+		}, {
+			"label":	"Harmony of Ice and Gold",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:12:15Z"
+		}, {
+			"label":	"Ascent to the Star-Eaters",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:12:19Z"
+		}, {
+			"label":	"CBORG IDE & CYBORD Hex-Decoder Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:12:23Z"
+		}, {
+			"label":	"Ghost in the Hex-Stream — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:12:28Z"
+		}]
+}

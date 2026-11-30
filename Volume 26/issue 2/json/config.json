@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Trial of the Prime Architect",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:25:58Z"
+		}, {
+			"label":	"Arena of Living Geometry",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:26:04Z"
+		}, {
+			"label":	"Breaching the Outer Core Gate",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:26:08Z"
+		}, {
+			"label":	"Dance of Blade and Halberd",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:26:14Z"
+		}, {
+			"label":	"Intercepting the Conduit Drill",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:26:20Z"
+		}, {
+			"label":	"Firewall at the Core Gate",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:26:25Z"
+		}, {
+			"label":	"The Second Ring of Wisdom",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:26:29Z"
+		}, {
+			"label":	"Celestial Shield Over the Dome",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:26:36Z"
+		}, {
+			"label":	"Judgment of the Prime Architect",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:26:40Z"
+		}, {
+			"label":	"Opening the Inner Sanctum",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:26:44Z"
+		}, {
+			"label":	"Battle for the Blueprints",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:26:51Z"
+		}, {
+			"label":	"CBORD Win32 Kernel & AVIS-DATALAKE Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:26:58Z"
+		}, {
+			"label":	"Trial of the Prime Architect — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:27:03Z"
+		}]
+}

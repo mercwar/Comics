@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Archive of Lost Worlds",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:17:46Z"
+		}, {
+			"label":	"Cathedral of Sapphire Pillars",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:17:50Z"
+		}, {
+			"label":	"The Architect's Threat",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:17:53Z"
+		}, {
+			"label":	"Mapping the Vault Schema",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:17:59Z"
+		}, {
+			"label":	"Echoes of the First Architects",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:18:05Z"
+		}, {
+			"label":	"Awakening the Omega Warden",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:18:11Z"
+		}, {
+			"label":	"Isolating the Vault Grid",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:18:15Z"
+		}, {
+			"label":	"Fortress of the Guardians",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:18:22Z"
+		}, {
+			"label":	"The Reactor Overload",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:18:27Z"
+		}, {
+			"label":	"Breaching the Reactor Sanctum",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:18:33Z"
+		}, {
+			"label":	"Confronting the Omega Warden",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:18:37Z"
+		}, {
+			"label":	"AVIS-DATALAKE & dc2sql Archive Engine",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:18:41Z"
+		}, {
+			"label":	"The Archive of Lost Worlds — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:18:45Z"
+		}]
+}

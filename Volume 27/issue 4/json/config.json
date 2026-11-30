@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"The Sister Constellation",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:40:03Z"
+		}, {
+			"label":	"Federating the Star-Index",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:40:08Z"
+		}, {
+			"label":	"Breaking the Clamps",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:40:12Z"
+		}, {
+			"label":	"Allied Fleet Arrival",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:40:16Z"
+		}, {
+			"label":	"Tracing the Dark-Matter Rift",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:40:22Z"
+		}, {
+			"label":	"The Gravitational Snare",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:40:28Z"
+		}, {
+			"label":	"Stabilizing the Dual-Galaxy Link",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:40:32Z"
+		}, {
+			"label":	"The Pathfinder Strike Team",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:40:37Z"
+		}, {
+			"label":	"Diving into the Dark-Matter Nebula",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:40:43Z"
+		}, {
+			"label":	"Ninety-Three Stars Shining",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:40:46Z"
+		}, {
+			"label":	"Maze of Dark Matter",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:40:51Z"
+		}, {
+			"label":	"AVIS-DATALAKE & dc2sql Federated Star-Index",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:40:55Z"
+		}, {
+			"label":	"The Sister Constellation — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:40:59Z"
+		}]
+}

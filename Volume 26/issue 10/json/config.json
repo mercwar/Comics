@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Architects of Tomorrow",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:34:44Z"
+		}, {
+			"label":	"The Crown Observatory",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:34:51Z"
+		}, {
+			"label":	"Pulse Across the Spiral",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:34:54Z"
+		}, {
+			"label":	"The Living Library Opened",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:35:02Z"
+		}, {
+			"label":	"Reinforcing the Ringworld",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:35:08Z"
+		}, {
+			"label":	"Bridges Across the Outer Rim",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:35:12Z"
+		}, {
+			"label":	"Valkyries of the Open Sky",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:35:16Z"
+		}, {
+			"label":	"Passing the Torch of Creation",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:35:20Z"
+		}, {
+			"label":	"Echoes Beyond the Spiral",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:35:23Z"
+		}, {
+			"label":	"Architects of Tomorrow",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:35:30Z"
+		}, {
+			"label":	"Beyond the Spiral",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:35:35Z"
+		}, {
+			"label":	"Complete Mercwar AI Constellation Ecosystem",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:35:39Z"
+		}, {
+			"label":	"Architects of Tomorrow — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:35:42Z"
+		}]
+}

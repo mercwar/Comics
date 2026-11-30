@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Crown of the Constellation",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:21:59Z"
+		}, {
+			"label":	"Sunrise Over New Horizon",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:22:03Z"
+		}, {
+			"label":	"Two Paths in the Stars",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:22:07Z"
+		}, {
+			"label":	"Rebuilding Sector Zero",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:22:11Z"
+		}, {
+			"label":	"New Homes in the Constellation",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:22:16Z"
+		}, {
+			"label":	"Guardians of the Rim",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:22:19Z"
+		}, {
+			"label":	"Synchronizing the Fifty-Seven Nodes",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:22:23Z"
+		}, {
+			"label":	"Igniting the Sovereign Beacon",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:22:28Z"
+		}, {
+			"label":	"Echoes of the First Architects",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:22:33Z"
+		}, {
+			"label":	"The Vanguard United",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:22:39Z"
+		}, {
+			"label":	"To the Heart of the Galaxy",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:22:50Z"
+		}, {
+			"label":	"Complete Mercwar AI & Constellation Ecosystem",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:22:57Z"
+		}, {
+			"label":	"Crown of the Constellation — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:23:02Z"
+		}]
+}

@@ -1,0 +1,59 @@
+{
+	"volume":	0,
+	"issue":	"",
+	"title":	"",
+	"subtitle":	"",
+	"pages":	[{
+			"label":	"Fire-Gem Overdrive",
+			"src":	"cover.jpg",
+			"created":	"2026-11-30T19:19:10Z"
+		}, {
+			"label":	"Barrage in the Reactor Sanctum",
+			"src":	"page_01.jpg",
+			"created":	"2026-11-30T19:19:15Z"
+		}, {
+			"label":	"Dueling Telemetry",
+			"src":	"page_02.jpg",
+			"created":	"2026-11-30T19:19:20Z"
+		}, {
+			"label":	"Solar Gauntlet Barrier",
+			"src":	"page_03.jpg",
+			"created":	"2026-11-30T19:19:24Z"
+		}, {
+			"label":	"Disarming the Titan",
+			"src":	"page_04.jpg",
+			"created":	"2026-11-30T19:19:30Z"
+		}, {
+			"label":	"Interceptor on the Catwalk",
+			"src":	"page_05.jpg",
+			"created":	"2026-11-30T19:19:37Z"
+		}, {
+			"label":	"The First Architects' Key",
+			"src":	"page_06.jpg",
+			"created":	"2026-11-30T19:19:48Z"
+		}, {
+			"label":	"Cryo-Stabilization",
+			"src":	"page_07.jpg",
+			"created":	"2026-11-30T19:19:54Z"
+		}, {
+			"label":	"Retreat of the Architect",
+			"src":	"page_08.jpg",
+			"created":	"2026-11-30T19:19:58Z"
+		}, {
+			"label":	"Opening the Datalake Floodgates",
+			"src":	"page_09.jpg",
+			"created":	"2026-11-30T19:20:03Z"
+		}, {
+			"label":	"The River of Light Begins",
+			"src":	"page_10.jpg",
+			"created":	"2026-11-30T19:20:07Z"
+		}, {
+			"label":	"Fire-Gem Engine & JOE-TRON Dispatch Suite",
+			"src":	"back_insert.jpg",
+			"created":	"2026-11-30T19:20:11Z"
+		}, {
+			"label":	"Fire-Gem Overdrive — Back Cover",
+			"src":	"back_cover.jpg",
+			"created":	"2026-11-30T19:20:17Z"
+		}]
+}
