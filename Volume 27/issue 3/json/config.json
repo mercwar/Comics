@@ -1,23 +1,73 @@
 {
-	"volume":	0,
-	"issue":	"",
-	"title":	"",
-	"subtitle":	"",
-	"pages":	[{
-			"label":	"Relay Rings Restored",
-			"src":	"page_09.jpg",
-			"created":	"2026-11-30T20:02:56Z"
-		}, {
-			"label":	"Bridging the Sister Constellation",
-			"src":	"page_10.jpg",
-			"created":	"2026-11-30T20:03:00Z"
-		}, {
-			"label":	"Sentinel Aegis & Quasar Swarm-Router Suite",
-			"src":	"back_insert.jpg",
-			"created":	"2026-11-30T20:03:08Z"
-		}, {
-			"label":	"Swarm of the Void-Harvesters — Back Cover",
-			"src":	"back_cover.jpg",
-			"created":	"2026-11-30T20:03:14Z"
-		}]
+  "volume": 27,
+  "issue": "03",
+  "title": "Swarm of the Void-Harvesters",
+  "subtitle": "VOLUME 27 — TITANS AND VALKYRIES HOLD THE RINGS",
+  "pages": [
+    {
+      "label": "Swarm of the Void-Harvesters",
+      "src": "cover.jpg",
+      "created": "2026-11-30T19:50:00Z"
+    },
+    {
+      "label": "Tempest Over the Relay Rings",
+      "src": "page_01.jpg",
+      "created": "2026-11-30T19:50:05Z"
+    },
+    {
+      "label": "Siphon Clamps Inbound",
+      "src": "page_02.jpg",
+      "created": "2026-11-30T19:50:10Z"
+    },
+    {
+      "label": "Graviton Cleave",
+      "src": "page_03.jpg",
+      "created": "2026-11-30T19:50:15Z"
+    },
+    {
+      "label": "Star-Glaives on the Promenade",
+      "src": "page_04.jpg",
+      "created": "2026-11-30T19:50:20Z"
+    },
+    {
+      "label": "The Dark-Matter Disruptor",
+      "src": "page_05.jpg",
+      "created": "2026-11-30T19:50:25Z"
+    },
+    {
+      "label": "Shield of the First Architects",
+      "src": "page_06.jpg",
+      "created": "2026-11-30T19:50:30Z"
+    },
+    {
+      "label": "Valiant Charge Through Orbit",
+      "src": "page_07.jpg",
+      "created": "2026-11-30T19:50:35Z"
+    },
+    {
+      "label": "Retreat into the Dark Rift",
+      "src": "page_08.jpg",
+      "created": "2026-11-30T19:50:40Z"
+    },
+    {
+      "label": "Relay Rings Restored",
+      "src": "page_09.jpg",
+      "created": "2026-11-30T20:02:56Z"
+    },
+    {
+      "label": "Bridging the Sister Constellation",
+      "src": "page_10.jpg",
+      "created": "2026-11-30T20:03:00Z"
+    },
+    {
+      "label": "Sentinel Aegis & Quasar Swarm-Router Suite",
+      "src": "back_insert.jpg",
+      "created": "2026-11-30T20:03:08Z"
+    },
+    {
+      "label": "Swarm of the Void-Harvesters — Back Cover",
+      "src": "back_cover.jpg",
+      "created": "2026-11-30T20:03:14Z"
+    }
+  ]
 }
