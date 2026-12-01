@@ -119,3 +119,8 @@ git clone https://github.com/mercwar/Comics
 
 
 *Created by **Mercwar (CVBGOD)** — Geared for Digital Vibrance.*
+
+<p align="left">
+  <b>Mercwar AI • Constellation Gateway Uplink • Cyborg Ecosystem</b><br/>
+  <sub>Copyright © Mercwar AI. All rights reserved.</sub>
+</p>
