@@ -1,0 +1,39 @@
+{
+	"volume":	30,
+	"issue":	"04",
+	"title":	"NEON OVERRIDE",
+	"subtitle":	"CITADEL OF CHROME",
+	"pages":	[{
+			"label":	"CITADEL OF CHROME COVER",
+			"src":	"vol30_issue04_cover.jpg",
+			"created":	"2026-12-13T03:55:08Z"
+		}, {
+			"label":	"GHOSTS AT THE GATE",
+			"src":	"vol30_issue04_page01.jpg",
+			"created":	"2026-12-13T03:55:18Z"
+		}, {
+			"label":	"BREACHING THE OUTER PLAZA",
+			"src":	"vol30_issue04_page02.jpg",
+			"created":	"2026-12-13T03:55:27Z"
+		}, {
+			"label":	"THE HALL OF ECHOES",
+			"src":	"vol30_issue04_page03.jpg",
+			"created":	"2026-12-13T03:55:37Z"
+		}, {
+			"label":	"IRON GUARDIAN",
+			"src":	"vol30_issue04_page04.jpg",
+			"created":	"2026-12-13T03:55:46Z"
+		}, {
+			"label":	"THE ARCHITECT'S THRONE",
+			"src":	"vol30_issue04_page05.jpg",
+			"created":	"2026-12-13T03:55:54Z"
+		}, {
+			"label":	"LIBERATION OF SECTOR NINE",
+			"src":	"vol30_issue04_page06.jpg",
+			"created":	"2026-12-13T03:56:03Z"
+		}, {
+			"label":	"CITADEL OF CHROME BACK COVER",
+			"src":	"vol30_issue04_backcover.jpg",
+			"created":	"2026-12-13T03:56:10Z"
+		}]
+}

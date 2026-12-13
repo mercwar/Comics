@@ -1,0 +1,39 @@
+{
+	"volume":	30,
+	"issue":	"05",
+	"title":	"NEON OVERRIDE",
+	"subtitle":	"GHOST IN THE SIGNAL",
+	"pages":	[{
+			"label":	"GHOST IN THE SIGNAL COVER",
+			"src":	"vol30_issue05_cover.jpg",
+			"created":	"2026-12-13T03:57:40Z"
+		}, {
+			"label":	"OFF-DUTY STATIC",
+			"src":	"vol30_issue05_page01.jpg",
+			"created":	"2026-12-13T03:57:51Z"
+		}, {
+			"label":	"VOICE FROM THE GRAVE",
+			"src":	"vol30_issue05_page02.jpg",
+			"created":	"2026-12-13T03:57:59Z"
+		}, {
+			"label":	"DIVE INTO THE SUNKEN SECTOR",
+			"src":	"vol30_issue05_page03.jpg",
+			"created":	"2026-12-13T03:58:09Z"
+		}, {
+			"label":	"REUNION UNDER FIRE",
+			"src":	"vol30_issue05_page04.jpg",
+			"created":	"2026-12-13T03:58:18Z"
+		}, {
+			"label":	"THUNDER ON THE CAUSEWAY",
+			"src":	"vol30_issue05_page05.jpg",
+			"created":	"2026-12-13T03:58:26Z"
+		}, {
+			"label":	"THE SECRET OF THE BLACK VAULT",
+			"src":	"vol30_issue05_page06.jpg",
+			"created":	"2026-12-13T03:58:34Z"
+		}, {
+			"label":	"GHOST IN THE SIGNAL BACK COVER",
+			"src":	"vol30_issue05_backcover.jpg",
+			"created":	"2026-12-13T03:58:43Z"
+		}]
+}

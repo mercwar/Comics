@@ -1,0 +1,39 @@
+{
+	"volume":	30,
+	"issue":	"07",
+	"title":	"NEON OVERRIDE",
+	"subtitle":	"THE SHADOW COUNCIL",
+	"pages":	[{
+			"label":	"THE SHADOW COUNCIL COVER",
+			"src":	"vol30_issue07_cover.jpg",
+			"created":	"2026-12-13T05:50:01Z"
+		}, {
+			"label":	"THE HIDDEN LEDGER",
+			"src":	"vol30_issue07_page01.jpg",
+			"created":	"2026-12-13T05:50:07Z"
+		}, {
+			"label":	"ASCENT TO THE APEX",
+			"src":	"vol30_issue07_page02.jpg",
+			"created":	"2026-12-13T05:50:13Z"
+		}, {
+			"label":	"WHISPERS IN THE GLASS GARDEN",
+			"src":	"vol30_issue07_page03.jpg",
+			"created":	"2026-12-13T05:50:22Z"
+		}, {
+			"label":	"THE ROYAL GUARD",
+			"src":	"vol30_issue07_page04.jpg",
+			"created":	"2026-12-13T05:50:27Z"
+		}, {
+			"label":	"BREAKING THE PUPPETEERS",
+			"src":	"vol30_issue07_page05.jpg",
+			"created":	"2026-12-13T05:50:35Z"
+		}, {
+			"label":	"NO MORE SHADOWS",
+			"src":	"vol30_issue07_page06.jpg",
+			"created":	"2026-12-13T05:50:42Z"
+		}, {
+			"label":	"THE SHADOW COUNCIL BACK COVER",
+			"src":	"vol30_issue07_backcover.jpg",
+			"created":	"2026-12-13T05:50:50Z"
+		}]
+}

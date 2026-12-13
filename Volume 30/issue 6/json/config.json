@@ -1,0 +1,39 @@
+{
+	"volume":	30,
+	"issue":	"06",
+	"title":	"NEON OVERRIDE",
+	"subtitle":	"DOOMSDAY ORBIT",
+	"pages":	[{
+			"label":	"DOOMSDAY ORBIT COVER",
+			"src":	"vol30_issue06_cover.jpg",
+			"created":	"2026-12-13T04:05:36Z"
+		}, {
+			"label":	"ORBITAL INSERTION",
+			"src":	"vol30_issue06_page01.jpg",
+			"created":	"2026-12-13T04:05:45Z"
+		}, {
+			"label":	"ZERO-GRAVITY BREACH",
+			"src":	"vol30_issue06_page02.jpg",
+			"created":	"2026-12-13T04:05:53Z"
+		}, {
+			"label":	"THE GRAVITY WELL CORRIDOR",
+			"src":	"vol30_issue06_page03.jpg",
+			"created":	"2026-12-13T04:06:03Z"
+		}, {
+			"label":	"THE SYNDICATE ADMIRAL",
+			"src":	"vol30_issue06_page04.jpg",
+			"created":	"2026-12-13T04:06:12Z"
+		}, {
+			"label":	"THE NEON OVERRIDE",
+			"src":	"vol30_issue06_page05.jpg",
+			"created":	"2026-12-13T04:06:22Z"
+		}, {
+			"label":	"GUARDIANS OF THE CONSTELLATION",
+			"src":	"vol30_issue06_page06.jpg",
+			"created":	"2026-12-13T04:06:32Z"
+		}, {
+			"label":	"DOOMSDAY ORBIT BACK COVER",
+			"src":	"vol30_issue06_backcover.jpg",
+			"created":	"2026-12-13T04:06:41Z"
+		}]
+}

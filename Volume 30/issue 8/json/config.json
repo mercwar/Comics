@@ -1,0 +1,39 @@
+{
+	"volume":	30,
+	"issue":	"08",
+	"title":	"NEON OVERRIDE",
+	"subtitle":	"THE IRON HARBOR",
+	"pages":	[{
+			"label":	"THE IRON HARBOR COVER",
+			"src":	"vol30_issue08_cover.jpg",
+			"created":	"2026-12-13T05:51:34Z"
+		}, {
+			"label":	"RUST AND MEMORY",
+			"src":	"vol30_issue08_page01.jpg",
+			"created":	"2026-12-13T05:51:41Z"
+		}, {
+			"label":	"BOARDING THE LEVIATHAN",
+			"src":	"vol30_issue08_page02.jpg",
+			"created":	"2026-12-13T05:51:49Z"
+		}, {
+			"label":	"THE CARGO HOLD",
+			"src":	"vol30_issue08_page03.jpg",
+			"created":	"2026-12-13T05:51:57Z"
+		}, {
+			"label":	"BROTHERS OF THE YARD",
+			"src":	"vol30_issue08_page04.jpg",
+			"created":	"2026-12-13T05:52:07Z"
+		}, {
+			"label":	"HARD TO PORT",
+			"src":	"vol30_issue08_page05.jpg",
+			"created":	"2026-12-13T05:52:18Z"
+		}, {
+			"label":	"SON OF THE HARBOR",
+			"src":	"vol30_issue08_page06.jpg",
+			"created":	"2026-12-13T05:52:26Z"
+		}, {
+			"label":	"THE IRON HARBOR BACK COVER",
+			"src":	"vol30_issue08_backcover.jpg",
+			"created":	"2026-12-13T05:52:34Z"
+		}]
+}

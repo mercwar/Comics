@@ -1,0 +1,133 @@
+@echo off
+setlocal EnableDelayedExpansion
+cd /d "%~dp0"
+
+echo ==================================================
+echo  MERCWAR COMICS - FAST PURE BATCH CONFIG GENERATOR
+echo  Target Folder: %CD%
+echo ==================================================
+
+for %%I in (".") do set "VOL_FOLDER=%%~nxI"
+set "VOL_NUM=0"
+for %%A in (%VOL_FOLDER%) do (
+    set "TOK=%%A"
+    set /a "TEST_NUM=TOK" 2>nul
+    if !TEST_NUM! gtr 0 set "VOL_NUM=!TEST_NUM!"
+)
+
+set "ISO_DATE=2026-12-13T00:00:00Z"
+
+for /d %%D in ("issue *") do (
+    call :ProcessIssue "%%~fD" "%%~nxD"
+)
+
+echo.
+echo ==================================================
+echo  Done! All issue configs generated.
+echo ==================================================
+pause
+exit /b 0
+
+:ProcessIssue
+set "ISSUE_DIR=%~1"
+set "ISSUE_NAME=%~2"
+set "IMG_DIR=%ISSUE_DIR%\images"
+if not exist "%IMG_DIR%\*.jpg" set "IMG_DIR=%ISSUE_DIR%"
+
+set "RAW_NUM=1"
+for %%A in (%ISSUE_NAME%) do (
+    set "TOK=%%A"
+    set /a "TEST_NUM=TOK" 2>nul
+    if !TEST_NUM! gtr 0 set "RAW_NUM=!TEST_NUM!"
+)
+set "PAD_NUM=0!RAW_NUM!"
+set "ISSUE_NUM=!PAD_NUM:~-2!"
+
+set "SORT_FILE=%TEMP%\mc_sort_!RANDOM!.txt"
+if exist "!SORT_FILE!" del /f /q "!SORT_FILE!"
+
+set "FILE_COUNT=0"
+for %%F in ("%IMG_DIR%\*.jpg" "%IMG_DIR%\*.jpeg" "%IMG_DIR%\*.png") do (
+    if exist "%%~fF" (
+        set /a FILE_COUNT+=1
+        set "FNAME=%%~nxF"
+        set "LNAME=%%~nF"
+        set "SORT_KEY=5000"
+        set "LABEL=PAGE"
+
+        if not "!LNAME:backcover=!"=="!LNAME!" (
+            set "SORT_KEY=9000"
+            set "LABEL=BACK COVER"
+        ) else if not "!LNAME:back_cover=!"=="!LNAME!" (
+            set "SORT_KEY=9000"
+            set "LABEL=BACK COVER"
+        ) else if not "!LNAME:front_cover=!"=="!LNAME!" (
+            set "SORT_KEY=1000"
+            set "LABEL=FRONT COVER"
+        ) else if not "!LNAME:cover=!"=="!LNAME!" (
+            set "SORT_KEY=1010"
+            set "LABEL=FRONT COVER"
+        ) else (
+            for /l %%P in (1,1,30) do (
+                if "!SORT_KEY!"=="5000" (
+                    if not "!LNAME:page_%%P_=!"=="!LNAME!" (
+                        set /a "S_VAL=2000 + %%P"
+                        set "SORT_KEY=!S_VAL!"
+                        set "P_PAD=0%%P"
+                        set "LABEL=PAGE !P_PAD:~-2!"
+                    ) else if not "!LNAME:page%%P_=!"=="!LNAME!" (
+                        set /a "S_VAL=2000 + %%P"
+                        set "SORT_KEY=!S_VAL!"
+                        set "P_PAD=0%%P"
+                        set "LABEL=PAGE !P_PAD:~-2!"
+                    )
+                )
+            )
+        )
+
+        >>"!SORT_FILE!" echo !SORT_KEY!^|!LABEL!^|!FNAME!
+    )
+)
+
+if !FILE_COUNT! equ 0 (
+    echo [SKIP] %ISSUE_NAME% - no images found.
+    if exist "!SORT_FILE!" del /f /q "!SORT_FILE!"
+    exit /b 0
+)
+
+set "OUT_JSON=%ISSUE_DIR%\config.json"
+(
+    echo {
+    echo   "volume": !VOL_NUM!,
+    echo   "issue": "!ISSUE_NUM!",
+    echo   "title": "CYBORG STATION",
+    echo   "subtitle": "ISSUE !ISSUE_NUM!",
+    echo   "pages": [
+) > "%OUT_JSON%"
+
+set "CUR_IDX=0"
+for /f "usebackq tokens=1,2,3 delims=|" %%A in (`sort "!SORT_FILE!"`) do (
+    set /a CUR_IDX+=1
+    set "P_LABEL=%%B"
+    set "P_SRC=%%C"
+
+    set "COMMA=,"
+    if !CUR_IDX! equ !FILE_COUNT! set "COMMA="
+
+    (
+        echo     {
+        echo       "label": "!P_LABEL!",
+        echo       "src": "!P_SRC!",
+        echo       "created": "!ISO_DATE!"
+        echo     }!COMMA!
+    ) >> "%OUT_JSON%"
+)
+
+(
+    echo   ]
+    echo }
+) >> "%OUT_JSON%"
+
+if exist "!SORT_FILE!" del /f /q "!SORT_FILE!"
+echo [OK] Generated: %OUT_JSON% (!FILE_COUNT! pages)
+exit /b 0

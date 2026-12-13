@@ -1,0 +1,39 @@
+{
+	"volume":	30,
+	"issue":	"03",
+	"title":	"NEON OVERRIDE",
+	"subtitle":	"FRACTURED CIRCUITS",
+	"pages":	[{
+			"label":	"FRACTURED CIRCUITS COVER",
+			"src":	"vol30_issue03_cover.jpg",
+			"created":	"2026-12-13T03:53:04Z"
+		}, {
+			"label":	"CRACKS IN THE ARMOR",
+			"src":	"vol30_issue03_page01.jpg",
+			"created":	"2026-12-13T03:53:14Z"
+		}, {
+			"label":	"GHOSTS OF OLD CODE",
+			"src":	"vol30_issue03_page02.jpg",
+			"created":	"2026-12-13T03:53:22Z"
+		}, {
+			"label":	"THE BETRAYAL TRAP",
+			"src":	"vol30_issue03_page03.jpg",
+			"created":	"2026-12-13T03:53:31Z"
+		}, {
+			"label":	"BROTHER AGAINST SISTER",
+			"src":	"vol30_issue03_page04.jpg",
+			"created":	"2026-12-13T03:53:41Z"
+		}, {
+			"label":	"BREAKING THE CHAIN",
+			"src":	"vol30_issue03_page05.jpg",
+			"created":	"2026-12-13T03:53:49Z"
+		}, {
+			"label":	"UNBROKEN SQUAD",
+			"src":	"vol30_issue03_page06.jpg",
+			"created":	"2026-12-13T03:53:57Z"
+		}, {
+			"label":	"FRACTURED CIRCUITS BACK COVER",
+			"src":	"vol30_issue03_backcover.jpg",
+			"created":	"2026-12-13T03:54:07Z"
+		}]
+}

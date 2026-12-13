@@ -1,0 +1,39 @@
+{
+	"volume":	30,
+	"issue":	"09",
+	"title":	"NEON OVERRIDE",
+	"subtitle":	"BLACKOUT IN SECTOR NINE",
+	"pages":	[{
+			"label":	"BLACKOUT IN SECTOR NINE COVER",
+			"src":	"vol30_issue09_cover.jpg",
+			"created":	"2026-12-13T05:53:12Z"
+		}, {
+			"label":	"LIGHTS OUT IN THE UNDER-WARD",
+			"src":	"vol30_issue09_page01.jpg",
+			"created":	"2026-12-13T05:53:19Z"
+		}, {
+			"label":	"VULTURES IN THE DARK",
+			"src":	"vol30_issue09_page02.jpg",
+			"created":	"2026-12-13T05:53:29Z"
+		}, {
+			"label":	"THE SUBSTATION TRAP",
+			"src":	"vol30_issue09_page03.jpg",
+			"created":	"2026-12-13T05:53:38Z"
+		}, {
+			"label":	"STEADY HANDS",
+			"src":	"vol30_issue09_page04.jpg",
+			"created":	"2026-12-13T05:53:48Z"
+		}, {
+			"label":	"THE SPARK OF LIFE",
+			"src":	"vol30_issue09_page05.jpg",
+			"created":	"2026-12-13T05:53:58Z"
+		}, {
+			"label":	"HEARTBEAT RESTORED",
+			"src":	"vol30_issue09_page06.jpg",
+			"created":	"2026-12-13T05:54:08Z"
+		}, {
+			"label":	"BLACKOUT IN SECTOR NINE BACK COVER",
+			"src":	"vol30_issue09_backcover.jpg",
+			"created":	"2026-12-13T05:54:17Z"
+		}]
+}

@@ -1,0 +1,43 @@
+{
+  "volume": 31,
+  "issue": "02",
+  "title": "THE CYBORG EVOLUTION",
+  "subtitle": "THE FIRST AUGMENT",
+  "pages": [
+    {
+      "label": "FRONT COVER",
+      "src": "cyborg_station_vol31_issue2_cover_1797140894425.jpg",
+      "created": "2026-12-13T01:51:00Z"
+    },
+    {
+      "label": "PAGE 01",
+      "src": "cyborg_station_vol31_issue2_page1_1797140905009.jpg",
+      "created": "2026-12-13T01:51:00Z"
+    },
+    {
+      "label": "PAGE 02",
+      "src": "cyborg_station_vol31_issue2_page2_1797140915837.jpg",
+      "created": "2026-12-13T01:51:00Z"
+    },
+    {
+      "label": "PAGE 03",
+      "src": "cyborg_station_vol31_issue2_page3_1797140925195.jpg",
+      "created": "2026-12-13T01:51:00Z"
+    },
+    {
+      "label": "PAGE 04",
+      "src": "cyborg_station_vol31_issue2_page4_1797140937180.jpg",
+      "created": "2026-12-13T01:51:00Z"
+    },
+    {
+      "label": "PAGE 05",
+      "src": "cyborg_station_vol31_issue2_page5_1797140949202.jpg",
+      "created": "2026-12-13T01:51:00Z"
+    },
+    {
+      "label": "BACK COVER",
+      "src": "cyborg_station_vol31_issue2_backcover_1797140960268.jpg",
+      "created": "2026-12-13T01:51:00Z"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "volume": 29,
+  "issue": "02",
+  "title": "CYBORG STATION",
+  "subtitle": "ISSUE 02",
+  "pages": [
+    {
+      "label": "FRONT COVER",
+      "src": "cyborg_station_front_cover_1797131870611.jpg",
+      "created": "2026-12-13T00:00:00Z"
+    },
+    {
+      "label": "FRONT COVER",
+      "src": "cyborg_station_issue2_cover_1797132143748.jpg",
+      "created": "2026-12-13T00:00:00Z"
+    },
+    {
+      "label": "PAGE 01",
+      "src": "cyborg_station_issue2_page1_1797132152085.jpg",
+      "created": "2026-12-13T00:00:00Z"
+    },
+    {
+      "label": "PAGE 02",
+      "src": "cyborg_station_issue2_page2_1797132160247.jpg",
+      "created": "2026-12-13T00:00:00Z"
+    },
+    {
+      "label": "PAGE 03",
+      "src": "cyborg_station_issue2_page3_1797132169953.jpg",
+      "created": "2026-12-13T00:00:00Z"
+    },
+    {
+      "label": "PAGE 04",
+      "src": "cyborg_station_issue2_page4_1797132179579.jpg",
+      "created": "2026-12-13T00:00:00Z"
+    },
+    {
+      "label": "PAGE 05",
+      "src": "cyborg_station_issue2_page5_1797132188947.jpg",
+      "created": "2026-12-13T00:00:00Z"
+    }
+  ]
+}

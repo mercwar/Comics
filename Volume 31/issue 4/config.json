@@ -1,0 +1,43 @@
+{
+  "volume": 31,
+  "issue": "04",
+  "title": "THE CYBORG EVOLUTION",
+  "subtitle": "BEYOND THE CONSTELLATION",
+  "pages": [
+    {
+      "label": "FRONT COVER",
+      "src": "cyborg_station_vol31_issue4_cover_1797141198854.jpg",
+      "created": "2026-12-13T01:51:00Z"
+    },
+    {
+      "label": "PAGE 01",
+      "src": "cyborg_station_vol31_issue4_page1_1797141209458.jpg",
+      "created": "2026-12-13T01:51:00Z"
+    },
+    {
+      "label": "PAGE 02",
+      "src": "cyborg_station_vol31_issue4_page2_1797141220317.jpg",
+      "created": "2026-12-13T01:51:00Z"
+    },
+    {
+      "label": "PAGE 03",
+      "src": "cyborg_station_vol31_issue4_page3_1797141230427.jpg",
+      "created": "2026-12-13T01:51:00Z"
+    },
+    {
+      "label": "PAGE 04",
+      "src": "cyborg_station_vol31_issue4_page4_1797141239336.jpg",
+      "created": "2026-12-13T01:51:00Z"
+    },
+    {
+      "label": "PAGE 05",
+      "src": "cyborg_station_vol31_issue4_page5_1797141247757.jpg",
+      "created": "2026-12-13T01:51:00Z"
+    },
+    {
+      "label": "BACK COVER",
+      "src": "cyborg_station_vol31_issue4_backcover_1797141256183.jpg",
+      "created": "2026-12-13T01:51:00Z"
+    }
+  ]
+}

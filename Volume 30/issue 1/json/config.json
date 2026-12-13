@@ -1,0 +1,48 @@
+{
+  "volume": 30,
+  "issue": "01",
+  "title": "NEON OVERRIDE",
+  "subtitle": "GHOSTS OF SECTOR NINE",
+  "pages": [
+    {
+      "label": "FRONT COVER",
+      "src": "vol30_issue01_cover.jpg",
+      "created": "2026-12-13T03:45:55Z"
+    },
+    {
+      "label": "STATIC IN THE ACID RAIN",
+      "src": "vol30_issue01_page01.jpg",
+      "created": "2026-12-13T03:46:03Z"
+    },
+    {
+      "label": "BLACK MARKET AMBUSH",
+      "src": "vol30_issue01_page02.jpg",
+      "created": "2026-12-13T03:46:12Z"
+    },
+    {
+      "label": "MAG-LEV EXPRESS",
+      "src": "vol30_issue01_page03.jpg",
+      "created": "2026-12-13T03:46:21Z"
+    },
+    {
+      "label": "THE OVERLORD OF CHROME",
+      "src": "vol30_issue01_page04.jpg",
+      "created": "2026-12-13T03:46:31Z"
+    },
+    {
+      "label": "THE CLEANSE PULSE",
+      "src": "vol30_issue01_page05.jpg",
+      "created": "2026-12-13T03:46:38Z"
+    },
+    {
+      "label": "DAWN OVER THE NEON SKYLINE",
+      "src": "vol30_issue01_page06.jpg",
+      "created": "2026-12-13T03:46:46Z"
+    },
+    {
+      "label": "BACK COVER",
+      "src": "vol30_issue01_backcover.jpg",
+      "created": "2026-12-13T03:46:55Z"
+    }
+  ]
+}

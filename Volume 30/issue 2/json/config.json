@@ -1,0 +1,39 @@
+{
+	"volume":	30,
+	"issue":	"02",
+	"title":	"NEON OVERRIDE",
+	"subtitle":	"PHANTOMS OF THE BLACK MIRROR",
+	"pages":	[{
+			"label":	"PHANTOMS OF THE BLACK MIRROR COVER",
+			"src":	"vol30_issue02_cover.jpg",
+			"created":	"2026-12-13T03:50:12Z"
+		}, {
+			"label":	"GHOST SIGNAL IN ORBIT",
+			"src":	"vol30_issue02_page01.jpg",
+			"created":	"2026-12-13T03:50:22Z"
+		}, {
+			"label":	"BREACHING THE BLACK MIRROR",
+			"src":	"vol30_issue02_page02.jpg",
+			"created":	"2026-12-13T03:50:30Z"
+		}, {
+			"label":	"MIRROR HALL AMBUSH",
+			"src":	"vol30_issue02_page03.jpg",
+			"created":	"2026-12-13T03:50:41Z"
+		}, {
+			"label":	"THE PHANTOM ARCHIVE",
+			"src":	"vol30_issue02_page04.jpg",
+			"created":	"2026-12-13T03:50:49Z"
+		}, {
+			"label":	"SHATTERING THE ARRAY",
+			"src":	"vol30_issue02_page05.jpg",
+			"created":	"2026-12-13T03:50:57Z"
+		}, {
+			"label":	"RETURN TO CYBORG STATION",
+			"src":	"vol30_issue02_page06.jpg",
+			"created":	"2026-12-13T03:51:05Z"
+		}, {
+			"label":	"PHANTOMS OF THE BLACK MIRROR BACK COVER",
+			"src":	"vol30_issue02_backcover.jpg",
+			"created":	"2026-12-13T03:51:14Z"
+		}]
+}
