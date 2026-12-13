@@ -1,0 +1,73 @@
+{
+  "volume": 32,
+  "issue": "01",
+  "title": "THE ECLIPSE WAR",
+  "subtitle": "THE CRIMSON ECLIPSE",
+  "pages": [
+    {
+      "label": "FRONT COVER",
+      "src": "gpt-image-2.5-sunburst_Full-bleed_vertical_American_comic_book_cover_Unreal_Engine_5.5_cinematic_sci-fi-0.jpg",
+      "created": "2026-12-13T02:47:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "gpt-image-2.5-sunburst_Single-panel_American_sci-fi_comic_book_action_illustration_bold_ink_outlines_bl-0.jpg",
+      "created": "2026-12-13T02:47:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "gpt-image-2.5-sunburst_Single-panel_American_sci-fi_comic_book_action_illustration_bold_ink_outlines_ex-0.jpg",
+      "created": "2026-12-13T02:47:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "gpt-image-2.5-sunburst_Single-panel_American_sci-fi_comic_book_action_illustration_bold_ink_outlines_in-0.jpg",
+      "created": "2026-12-13T02:47:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "gpt-image-2.5-sunburst_Single-panel_American_sci-fi_comic_book_action_illustration_bold_ink_outlines_ra-0.jpg",
+      "created": "2026-12-13T02:47:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "gpt-image-2.5-sunburst_Single-panel_American_sci-fi_comic_book_action_illustration_bold_ink_outlines_vi-0.jpg",
+      "created": "2026-12-13T02:47:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "gpt-image-2.5-sunburst_Single-panel_American_sci-fi_comic_book_cliffhanger_illustration_bold_ink_outlin-0.jpg",
+      "created": "2026-12-13T02:47:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "gpt-image-2.5-sunburst_Single-panel_American_sci-fi_comic_book_drama_illustration_bold_ink_outlines_moo-0.jpg",
+      "created": "2026-12-13T02:47:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "gpt-image-2.5-sunburst_Single-panel_American_sci-fi_comic_book_drama_illustration_bold_ink_outlines_omi-0.jpg",
+      "created": "2026-12-13T02:47:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "gpt-image-2.5-sunburst_Single-panel_American_sci-fi_comic_book_illustration_bold_ink_outlines_dramatic_-0.jpg",
+      "created": "2026-12-13T02:47:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "gpt-image-2.5-sunburst_Single-panel_American_sci-fi_comic_book_illustration_bold_ink_outlines_moody_cri-0.jpg",
+      "created": "2026-12-13T02:47:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "gpt-image-2.5-sunburst_Single-panel_American_sci-fi_comic_book_space_action_illustration_bold_ink_outli-0.jpg",
+      "created": "2026-12-13T02:47:00Z"
+    },
+    {
+      "label": "BACK COVER",
+      "src": "gpt-image-2.5-sunburst_Full-bleed_vertical_American_comic_book_back_cover_graphic_design_Unreal_Engine_-0.jpg",
+      "created": "2026-12-13T02:47:00Z"
+    }
+  ]
+}
