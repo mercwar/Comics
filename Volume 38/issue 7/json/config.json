@@ -1,0 +1,68 @@
+{
+  "volume": 38,
+  "issue": "07",
+  "title": "THE DAWN OF HYPERION",
+  "subtitle": "THE NEBULA OF MIRRORS",
+  "pages": [
+    {
+      "label": "FRONT COVER",
+      "src": "vol38_issue07_cover.jpg",
+      "created": "2026-12-13T09:03:05Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue07_page01.jpg",
+      "created": "2026-12-13T09:03:05Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue07_page02.jpg",
+      "created": "2026-12-13T09:03:05Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue07_page03.jpg",
+      "created": "2026-12-13T09:03:05Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue07_page04.jpg",
+      "created": "2026-12-13T09:03:05Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue07_page05.jpg",
+      "created": "2026-12-13T09:03:05Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue07_page06.jpg",
+      "created": "2026-12-13T09:03:05Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue07_page07.jpg",
+      "created": "2026-12-13T09:03:05Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue07_page08.jpg",
+      "created": "2026-12-13T09:03:05Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue07_page09.jpg",
+      "created": "2026-12-13T09:03:05Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue07_page10.jpg",
+      "created": "2026-12-13T09:03:05Z"
+    },
+    {
+      "label": "BACK COVER",
+      "src": "vol38_issue07_backcover.jpg",
+      "created": "2026-12-13T09:03:05Z"
+    }
+  ]
+}

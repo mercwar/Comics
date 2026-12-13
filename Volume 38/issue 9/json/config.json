@@ -1,0 +1,68 @@
+{
+  "volume": 38,
+  "issue": "09",
+  "title": "THE DAWN OF HYPERION",
+  "subtitle": "THE ZERO-POINT ABYSS",
+  "pages": [
+    {
+      "label": "FRONT COVER",
+      "src": "vol38_issue09_cover.jpg",
+      "created": "2026-12-13T09:07:40Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue09_page01.jpg",
+      "created": "2026-12-13T09:07:40Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue09_page02.jpg",
+      "created": "2026-12-13T09:07:40Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue09_page03.jpg",
+      "created": "2026-12-13T09:07:40Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue09_page04.jpg",
+      "created": "2026-12-13T09:07:40Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue09_page05.jpg",
+      "created": "2026-12-13T09:07:40Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue09_page06.jpg",
+      "created": "2026-12-13T09:07:40Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue09_page07.jpg",
+      "created": "2026-12-13T09:07:40Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue09_page08.jpg",
+      "created": "2026-12-13T09:07:40Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue09_page09.jpg",
+      "created": "2026-12-13T09:07:40Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue09_page10.jpg",
+      "created": "2026-12-13T09:07:40Z"
+    },
+    {
+      "label": "BACK COVER",
+      "src": "vol38_issue09_backcover.jpg",
+      "created": "2026-12-13T09:07:40Z"
+    }
+  ]
+}

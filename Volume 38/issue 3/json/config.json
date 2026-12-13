@@ -1,0 +1,68 @@
+{
+  "volume": 38,
+  "issue": "03",
+  "title": "THE DAWN OF HYPERION",
+  "subtitle": "THE SINGULARITY THRONE",
+  "pages": [
+    {
+      "label": "FRONT COVER",
+      "src": "vol38_issue03_cover.jpg",
+      "created": "2026-12-13T03:42:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue03_page01.jpg",
+      "created": "2026-12-13T03:42:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue03_page02.jpg",
+      "created": "2026-12-13T03:42:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue03_page03.jpg",
+      "created": "2026-12-13T03:42:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue03_page04.jpg",
+      "created": "2026-12-13T03:42:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue03_page05.jpg",
+      "created": "2026-12-13T03:42:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue03_page06.jpg",
+      "created": "2026-12-13T03:42:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue03_page07.jpg",
+      "created": "2026-12-13T03:42:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue03_page08.jpg",
+      "created": "2026-12-13T03:42:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue03_page09.jpg",
+      "created": "2026-12-13T03:42:00Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue03_page10.jpg",
+      "created": "2026-12-13T03:42:00Z"
+    },
+    {
+      "label": "BACK COVER",
+      "src": "vol38_issue03_backcover.jpg",
+      "created": "2026-12-13T03:42:00Z"
+    }
+  ]
+}

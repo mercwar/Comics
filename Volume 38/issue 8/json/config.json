@@ -1,0 +1,68 @@
+{
+  "volume": 38,
+  "issue": "08",
+  "title": "THE DAWN OF HYPERION",
+  "subtitle": "THE RIM OF ETERNITY",
+  "pages": [
+    {
+      "label": "FRONT COVER",
+      "src": "vol38_issue08_cover.jpg",
+      "created": "2026-12-13T09:05:17Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue08_page01.jpg",
+      "created": "2026-12-13T09:05:17Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue08_page02.jpg",
+      "created": "2026-12-13T09:05:17Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue08_page03.jpg",
+      "created": "2026-12-13T09:05:17Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue08_page04.jpg",
+      "created": "2026-12-13T09:05:17Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue08_page05.jpg",
+      "created": "2026-12-13T09:05:17Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue08_page06.jpg",
+      "created": "2026-12-13T09:05:17Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue08_page07.jpg",
+      "created": "2026-12-13T09:05:17Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue08_page08.jpg",
+      "created": "2026-12-13T09:05:17Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue08_page09.jpg",
+      "created": "2026-12-13T09:05:17Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue08_page10.jpg",
+      "created": "2026-12-13T09:05:17Z"
+    },
+    {
+      "label": "BACK COVER",
+      "src": "vol38_issue08_backcover.jpg",
+      "created": "2026-12-13T09:05:17Z"
+    }
+  ]
+}

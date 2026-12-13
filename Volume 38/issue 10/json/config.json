@@ -1,0 +1,68 @@
+{
+  "volume": 38,
+  "issue": "10",
+  "title": "THE DAWN OF HYPERION",
+  "subtitle": "THE ETERNAL DAWN",
+  "pages": [
+    {
+      "label": "FRONT COVER",
+      "src": "vol38_issue10_cover.jpg",
+      "created": "2026-12-13T09:09:49Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue10_page01.jpg",
+      "created": "2026-12-13T09:09:49Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue10_page02.jpg",
+      "created": "2026-12-13T09:09:49Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue10_page03.jpg",
+      "created": "2026-12-13T09:09:49Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue10_page04.jpg",
+      "created": "2026-12-13T09:09:49Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue10_page05.jpg",
+      "created": "2026-12-13T09:09:49Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue10_page06.jpg",
+      "created": "2026-12-13T09:09:49Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue10_page07.jpg",
+      "created": "2026-12-13T09:09:49Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue10_page08.jpg",
+      "created": "2026-12-13T09:09:49Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue10_page09.jpg",
+      "created": "2026-12-13T09:09:49Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue10_page10.jpg",
+      "created": "2026-12-13T09:09:49Z"
+    },
+    {
+      "label": "BACK COVER",
+      "src": "vol38_issue10_backcover.jpg",
+      "created": "2026-12-13T09:09:49Z"
+    }
+  ]
+}

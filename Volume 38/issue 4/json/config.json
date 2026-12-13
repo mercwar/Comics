@@ -1,0 +1,68 @@
+{
+  "volume": 38,
+  "issue": "04",
+  "title": "THE DAWN OF HYPERION",
+  "subtitle": "ASHES OF THE CROWN",
+  "pages": [
+    {
+      "label": "FRONT COVER",
+      "src": "vol38_issue04_cover.jpg",
+      "created": "2026-12-13T08:52:54Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue04_page01.jpg",
+      "created": "2026-12-13T08:52:54Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue04_page02.jpg",
+      "created": "2026-12-13T08:52:54Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue04_page03.jpg",
+      "created": "2026-12-13T08:52:54Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue04_page04.jpg",
+      "created": "2026-12-13T08:52:54Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue04_page05.jpg",
+      "created": "2026-12-13T08:52:54Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue04_page06.jpg",
+      "created": "2026-12-13T08:52:54Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue04_page07.jpg",
+      "created": "2026-12-13T08:52:54Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue04_page08.jpg",
+      "created": "2026-12-13T08:52:54Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue04_page09.jpg",
+      "created": "2026-12-13T08:52:54Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue04_page10.jpg",
+      "created": "2026-12-13T08:52:54Z"
+    },
+    {
+      "label": "BACK COVER",
+      "src": "vol38_issue04_backcover.jpg",
+      "created": "2026-12-13T08:52:54Z"
+    }
+  ]
+}

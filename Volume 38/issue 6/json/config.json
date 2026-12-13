@@ -1,0 +1,68 @@
+{
+  "volume": 38,
+  "issue": "06",
+  "title": "THE DAWN OF HYPERION",
+  "subtitle": "THE ASTRAL NEXUS",
+  "pages": [
+    {
+      "label": "FRONT COVER",
+      "src": "vol38_issue06_cover.jpg",
+      "created": "2026-12-13T09:01:01Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue06_page01.jpg",
+      "created": "2026-12-13T09:01:01Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue06_page02.jpg",
+      "created": "2026-12-13T09:01:01Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue06_page03.jpg",
+      "created": "2026-12-13T09:01:01Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue06_page04.jpg",
+      "created": "2026-12-13T09:01:01Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue06_page05.jpg",
+      "created": "2026-12-13T09:01:01Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue06_page06.jpg",
+      "created": "2026-12-13T09:01:01Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue06_page07.jpg",
+      "created": "2026-12-13T09:01:01Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue06_page08.jpg",
+      "created": "2026-12-13T09:01:01Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue06_page09.jpg",
+      "created": "2026-12-13T09:01:01Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue06_page10.jpg",
+      "created": "2026-12-13T09:01:01Z"
+    },
+    {
+      "label": "BACK COVER",
+      "src": "vol38_issue06_backcover.jpg",
+      "created": "2026-12-13T09:01:01Z"
+    }
+  ]
+}

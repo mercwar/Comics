@@ -1,0 +1,68 @@
+{
+  "volume": 38,
+  "issue": "05",
+  "title": "THE DAWN OF HYPERION",
+  "subtitle": "THE ECLIPSE FORGE",
+  "pages": [
+    {
+      "label": "FRONT COVER",
+      "src": "vol38_issue05_cover.jpg",
+      "created": "2026-12-13T08:56:11Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue05_page01.jpg",
+      "created": "2026-12-13T08:56:11Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue05_page02.jpg",
+      "created": "2026-12-13T08:56:11Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue05_page03.jpg",
+      "created": "2026-12-13T08:56:11Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue05_page04.jpg",
+      "created": "2026-12-13T08:56:11Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue05_page05.jpg",
+      "created": "2026-12-13T08:56:11Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue05_page06.jpg",
+      "created": "2026-12-13T08:56:11Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue05_page07.jpg",
+      "created": "2026-12-13T08:56:11Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue05_page08.jpg",
+      "created": "2026-12-13T08:56:11Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue05_page09.jpg",
+      "created": "2026-12-13T08:56:11Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol38_issue05_page10.jpg",
+      "created": "2026-12-13T08:56:11Z"
+    },
+    {
+      "label": "BACK COVER",
+      "src": "vol38_issue05_backcover.jpg",
+      "created": "2026-12-13T08:56:11Z"
+    }
+  ]
+}
