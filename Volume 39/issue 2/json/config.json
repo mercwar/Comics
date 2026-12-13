@@ -1,0 +1,53 @@
+{
+  "volume": 39,
+  "issue": "02",
+  "title": "CYBORG EVOLUTION V5",
+  "subtitle": "VOL. 39 ISSUE 02",
+  "pages": [
+    {
+      "label": "FRONT COVER",
+      "src": "vol39_issue02_cover.jpg",
+      "created": "2026-12-13T09:22:04Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol39_issue02_page01.jpg",
+      "created": "2026-12-13T09:22:04Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol39_issue02_page02.jpg",
+      "created": "2026-12-13T09:22:04Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol39_issue02_page03.jpg",
+      "created": "2026-12-13T09:22:04Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol39_issue02_page04.jpg",
+      "created": "2026-12-13T09:22:04Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol39_issue02_page05.jpg",
+      "created": "2026-12-13T09:22:04Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol39_issue02_page06.jpg",
+      "created": "2026-12-13T09:22:04Z"
+    },
+    {
+      "label": "PAGE",
+      "src": "vol39_issue02_page07.jpg",
+      "created": "2026-12-13T09:22:04Z"
+    },
+    {
+      "label": "BACK COVER",
+      "src": "vol39_issue02_backcover.jpg",
+      "created": "2026-12-13T09:22:04Z"
+    }
+  ]
+}
