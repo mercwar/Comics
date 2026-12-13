@@ -1336,7 +1336,7 @@
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%201/images/cyborg_station_vol31_issue1_page2_1797134661989.jpg</loc>
   </url>
   <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%201/config.json</loc>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%201/json/config.json</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%203/images/cyborg_station_vol31_issue3_page4_1797141125203.jpg</loc>
@@ -1360,7 +1360,7 @@
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%203/images/cyborg_station_vol31_issue3_page3_1797141115551.jpg</loc>
   </url>
   <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%203/config.json</loc>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%203/json/config.json</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%204/images/cyborg_station_vol31_issue4_page1_1797141209458.jpg</loc>
@@ -1384,7 +1384,7 @@
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%204/images/cyborg_station_vol31_issue4_cover_1797141198854.jpg</loc>
   </url>
   <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%204/config.json</loc>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%204/json/config.json</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%202/images/cyborg_station_vol31_issue2_page2_1797140915837.jpg</loc>
@@ -1429,7 +1429,7 @@
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%202/images/cyborg_station_vol31_issue2_page5_1797140949202.jpg</loc>
   </url>
   <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%202/config.json</loc>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2031/issue%202/json/config.json</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%205/issue%201/images/755215ad-72ca-4db3-9989-4e2c88d5ff84.jpg</loc>
@@ -4480,7 +4480,7 @@
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%201/images/cyborg_station_page_2_1797131702773.jpg</loc>
   </url>
   <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%201/config.json</loc>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%201/json/config.json</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%203/images/cyborg_station_issue3_page4_1797132339394.jpg</loc>
@@ -4501,7 +4501,7 @@
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%203/images/cyborg_station_issue3_page5_1797132348585.jpg</loc>
   </url>
   <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%203/config.json</loc>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%203/json/config.json</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%204/images/cyborg_station_issue4_page3_1797132465186.jpg</loc>
@@ -4522,7 +4522,7 @@
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%204/images/cyborg_station_issue4_page1_1797132447623.jpg</loc>
   </url>
   <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%204/config.json</loc>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%204/json/config.json</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%205/images/cyborg_station_issue5_page3_1797132624362.jpg</loc>
@@ -4546,7 +4546,7 @@
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%205/images/cyborg_station_issue5_page1_1797132603920.jpg</loc>
   </url>
   <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%205/config.json</loc>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%205/json/config.json</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%202/images/cyborg_station_front_cover_1797131870611.jpg</loc>
@@ -4570,7 +4570,7 @@
     <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%202/images/cyborg_station_issue2_page1_1797132152085.jpg</loc>
   </url>
   <url>
-    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%202/config.json</loc>
+    <loc>https://github.com/mercwar/Comics/blob/main/Volume%2029/issue%202/json/config.json</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/README.md</loc>
@@ -8072,6 +8072,9 @@
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/style1.css</loc>
+  </url>
+  <url>
+    <loc>https://github.com/mercwar/Comics/blob/main/move_config.bat</loc>
   </url>
   <url>
     <loc>https://github.com/mercwar/Comics/blob/main/png_info.bat</loc>
