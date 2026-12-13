@@ -38,6 +38,7 @@
 
 ![cbi](images/cb4.png)
 
+###### "<i>I am CVBGOD, and I have given it to you<i>!""
 
 ### 🌌 *AVIS Protocol — Origional Volumes 1-4 and Issues*
 
@@ -119,3 +120,8 @@ git clone https://github.com/mercwar/Comics
 
 
 *Created by **Mercwar (CVBGOD)** — Geared for Digital Vibrance.*
+
+<p align="left">
+  <b>Mercwar AI • Constellation Gateway Uplink • Cyborg Ecosystem</b><br/>
+  <sub>Copyright © Mercwar AI. All rights reserved.</sub>
+</p>
