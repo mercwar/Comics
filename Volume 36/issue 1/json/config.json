@@ -1,0 +1,39 @@
+{
+	"volume":	36,
+	"issue":	"01",
+	"title":	"ABYSSAL HORIZON",
+	"subtitle":	"THE SUNKEN CITADEL",
+	"pages":	[{
+			"label":	"THE SUNKEN CITADEL COVER",
+			"src":	"vol36_issue01_cover.jpg",
+			"created":	"2026-12-13T08:01:09Z"
+		}, {
+			"label":	"DESCENT TO NEREUS-9",
+			"src":	"vol36_issue01_page01.jpg",
+			"created":	"2026-12-13T08:01:17Z"
+		}, {
+			"label":	"THE ABYSSAL TRENCH",
+			"src":	"vol36_issue01_page02.jpg",
+			"created":	"2026-12-13T08:01:24Z"
+		}, {
+			"label":	"SUB-AQUATIC AMBUSH",
+			"src":	"vol36_issue01_page03.jpg",
+			"created":	"2026-12-13T08:01:36Z"
+		}, {
+			"label":	"WRATH OF THE LEVIATHAN",
+			"src":	"vol36_issue01_page04.jpg",
+			"created":	"2026-12-13T08:01:43Z"
+		}, {
+			"label":	"SEALING THE THERMAL VENT",
+			"src":	"vol36_issue01_page05.jpg",
+			"created":	"2026-12-13T08:01:52Z"
+		}, {
+			"label":	"LIGHT IN THE DEEP",
+			"src":	"vol36_issue01_page06.jpg",
+			"created":	"2026-12-13T08:01:59Z"
+		}, {
+			"label":	"THE SUNKEN CITADEL BACK COVER",
+			"src":	"vol36_issue01_backcover.jpg",
+			"created":	"2026-12-13T08:02:25Z"
+		}]
+}

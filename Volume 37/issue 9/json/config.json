@@ -1,0 +1,39 @@
+{
+	"volume":	37,
+	"issue":	"09",
+	"title":	"OUTER REACH",
+	"subtitle":	"THE SYNDICATE BASTION",
+	"pages":	[{
+			"label":	"THE SYNDICATE BASTION COVER",
+			"src":	"vol37_issue09_cover.jpg",
+			"created":	"2026-12-13T08:13:15Z"
+		}, {
+			"label":	"THE OBSIDIAN RIFT",
+			"src":	"vol37_issue09_page01.jpg",
+			"created":	"2026-12-13T08:13:21Z"
+		}, {
+			"label":	"BREACHING THE CHAIN-BRIDGE",
+			"src":	"vol37_issue09_page02.jpg",
+			"created":	"2026-12-13T08:13:28Z"
+		}, {
+			"label":	"HANGAR OF THIEVES",
+			"src":	"vol37_issue09_page03.jpg",
+			"created":	"2026-12-13T08:13:36Z"
+		}, {
+			"label":	"THE WARLORD'S LIEUTENANT",
+			"src":	"vol37_issue09_page04.jpg",
+			"created":	"2026-12-13T08:13:44Z"
+		}, {
+			"label":	"TAKING THE CITADEL CORE",
+			"src":	"vol37_issue09_page05.jpg",
+			"created":	"2026-12-13T08:13:52Z"
+		}, {
+			"label":	"THE FINAL COORDINATE",
+			"src":	"vol37_issue09_page06.jpg",
+			"created":	"2026-12-13T08:13:59Z"
+		}, {
+			"label":	"THE SYNDICATE BASTION BACK COVER",
+			"src":	"vol37_issue09_backcover.jpg",
+			"created":	"2026-12-13T08:14:09Z"
+		}]
+}

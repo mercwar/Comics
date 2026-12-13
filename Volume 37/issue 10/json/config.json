@@ -1,0 +1,39 @@
+{
+	"volume":	37,
+	"issue":	"10",
+	"title":	"OUTER REACH",
+	"subtitle":	"CROWN OF THE REACH",
+	"pages":	[{
+			"label":	"CROWN OF THE REACH COVER",
+			"src":	"vol37_issue10_cover.jpg",
+			"created":	"2026-12-13T08:14:19Z"
+		}, {
+			"label":	"THE SOVEREIGN DREADNOUGHT",
+			"src":	"vol37_issue10_page01.jpg",
+			"created":	"2026-12-13T08:14:26Z"
+		}, {
+			"label":	"THRONE OF THE SYNDICATE",
+			"src":	"vol37_issue10_page02.jpg",
+			"created":	"2026-12-13T08:14:37Z"
+		}, {
+			"label":	"GUARDIANS IN SYNC",
+			"src":	"vol37_issue10_page03.jpg",
+			"created":	"2026-12-13T08:14:44Z"
+		}, {
+			"label":	"CLASH FOR THE REACH",
+			"src":	"vol37_issue10_page04.jpg",
+			"created":	"2026-12-13T08:14:53Z"
+		}, {
+			"label":	"FALL OF THE OVERLORD",
+			"src":	"vol37_issue10_page05.jpg",
+			"created":	"2026-12-13T08:15:02Z"
+		}, {
+			"label":	"CROWN OF THE CONSTELLATION",
+			"src":	"vol37_issue10_page06.jpg",
+			"created":	"2026-12-13T08:15:08Z"
+		}, {
+			"label":	"CROWN OF THE REACH BACK COVER",
+			"src":	"vol37_issue10_backcover.jpg",
+			"created":	"2026-12-13T08:15:15Z"
+		}]
+}

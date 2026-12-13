@@ -1,0 +1,39 @@
+{
+	"volume":	33,
+	"issue":	"01",
+	"title":	"NEON DYNASTY",
+	"subtitle":	"GHOST PROTOCOL",
+	"pages":	[{
+			"label":	"GHOST PROTOCOL COVER",
+			"src":	"vol33_issue01_cover.jpg",
+			"created":	"2026-12-13T07:51:16Z"
+		}, {
+			"label":	"THE DARKNET BOUNTY",
+			"src":	"vol33_issue01_page01.jpg",
+			"created":	"2026-12-13T07:51:24Z"
+		}, {
+			"label":	"THE KURO TRACKERS",
+			"src":	"vol33_issue01_page02.jpg",
+			"created":	"2026-12-13T07:51:32Z"
+		}, {
+			"label":	"FLIGHT THROUGH THE NEON CANYON",
+			"src":	"vol33_issue01_page03.jpg",
+			"created":	"2026-12-13T07:51:38Z"
+		}, {
+			"label":	"TURNING THE TABLES",
+			"src":	"vol33_issue01_page04.jpg",
+			"created":	"2026-12-13T07:51:43Z"
+		}, {
+			"label":	"THE IRON SHOGUN",
+			"src":	"vol33_issue01_page05.jpg",
+			"created":	"2026-12-13T07:51:50Z"
+		}, {
+			"label":	"GHOST PROTOCOL COMPLETE",
+			"src":	"vol33_issue01_page06.jpg",
+			"created":	"2026-12-13T07:51:58Z"
+		}, {
+			"label":	"GHOST PROTOCOL BACK COVER",
+			"src":	"vol33_issue01_backcover.jpg",
+			"created":	"2026-12-13T07:52:06Z"
+		}]
+}

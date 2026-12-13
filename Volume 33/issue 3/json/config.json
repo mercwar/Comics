@@ -1,0 +1,39 @@
+{
+	"volume":	33,
+	"issue":	"03",
+	"title":	"NEON DYNASTY",
+	"subtitle":	"THE KURO CITADEL",
+	"pages":	[{
+			"label":	"THE KURO CITADEL COVER",
+			"src":	"vol33_issue03_cover.jpg",
+			"created":	"2026-12-13T07:54:49Z"
+		}, {
+			"label":	"THE IRON GATES",
+			"src":	"vol33_issue03_page01.jpg",
+			"created":	"2026-12-13T07:55:00Z"
+		}, {
+			"label":	"THE WING FACTORY",
+			"src":	"vol33_issue03_page02.jpg",
+			"created":	"2026-12-13T07:55:08Z"
+		}, {
+			"label":	"SWARM OF SHADOWS",
+			"src":	"vol33_issue03_page03.jpg",
+			"created":	"2026-12-13T07:55:18Z"
+		}, {
+			"label":	"THE CEO'S GAMBIT",
+			"src":	"vol33_issue03_page04.jpg",
+			"created":	"2026-12-13T07:55:26Z"
+		}, {
+			"label":	"FALL OF THE DYNASTY",
+			"src":	"vol33_issue03_page05.jpg",
+			"created":	"2026-12-13T07:55:40Z"
+		}, {
+			"label":	"DAWN OF A NEW DYNASTY",
+			"src":	"vol33_issue03_page06.jpg",
+			"created":	"2026-12-13T07:55:48Z"
+		}, {
+			"label":	"THE KURO CITADEL BACK COVER",
+			"src":	"vol33_issue03_backcover.jpg",
+			"created":	"2026-12-13T07:55:55Z"
+		}]
+}

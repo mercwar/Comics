@@ -1,0 +1,39 @@
+{
+	"volume":	37,
+	"issue":	"02",
+	"title":	"OUTER REACH",
+	"subtitle":	"THE FROZEN RELAY",
+	"pages":	[{
+			"label":	"THE FROZEN RELAY COVER",
+			"src":	"vol37_issue02_cover.jpg",
+			"created":	"2026-12-13T08:04:58Z"
+		}, {
+			"label":	"WHITE-OUT ON GLACIES-7",
+			"src":	"vol37_issue02_page01.jpg",
+			"created":	"2026-12-13T08:05:05Z"
+		}, {
+			"label":	"THE FROZEN BUNKER",
+			"src":	"vol37_issue02_page02.jpg",
+			"created":	"2026-12-13T08:05:16Z"
+		}, {
+			"label":	"AMBUSH ON THE GLACIER",
+			"src":	"vol37_issue02_page03.jpg",
+			"created":	"2026-12-13T08:05:26Z"
+		}, {
+			"label":	"AVALANCHE STRIKE",
+			"src":	"vol37_issue02_page04.jpg",
+			"created":	"2026-12-13T08:05:45Z"
+		}, {
+			"label":	"IGNITING THE SUB-SPACE DISH",
+			"src":	"vol37_issue02_page05.jpg",
+			"created":	"2026-12-13T08:05:56Z"
+		}, {
+			"label":	"AURORA OVER THE REACH",
+			"src":	"vol37_issue02_page06.jpg",
+			"created":	"2026-12-13T08:06:05Z"
+		}, {
+			"label":	"THE FROZEN RELAY BACK COVER",
+			"src":	"vol37_issue02_backcover.jpg",
+			"created":	"2026-12-13T08:06:14Z"
+		}]
+}

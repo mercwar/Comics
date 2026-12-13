@@ -1,0 +1,39 @@
+{
+	"volume":	37,
+	"issue":	"06",
+	"title":	"OUTER REACH",
+	"subtitle":	"THE IRON ASTEROID",
+	"pages":	[{
+			"label":	"THE IRON ASTEROID COVER",
+			"src":	"vol37_issue06_cover.jpg",
+			"created":	"2026-12-13T08:09:54Z"
+		}, {
+			"label":	"THE KESSLER AMBUSH",
+			"src":	"vol37_issue06_page01.jpg",
+			"created":	"2026-12-13T08:10:03Z"
+		}, {
+			"label":	"THE HOLLOW FOUNDRY",
+			"src":	"vol37_issue06_page02.jpg",
+			"created":	"2026-12-13T08:10:11Z"
+		}, {
+			"label":	"HOLDING BAY RESCUE",
+			"src":	"vol37_issue06_page03.jpg",
+			"created":	"2026-12-13T08:10:18Z"
+		}, {
+			"label":	"FORGE-MASTER OF THE SYNDICATE",
+			"src":	"vol37_issue06_page04.jpg",
+			"created":	"2026-12-13T08:10:26Z"
+		}, {
+			"label":	"IGNITION OF THE FOUNDRY CORE",
+			"src":	"vol37_issue06_page05.jpg",
+			"created":	"2026-12-13T08:10:33Z"
+		}, {
+			"label":	"CLEAR LANES TO THE REACH",
+			"src":	"vol37_issue06_page06.jpg",
+			"created":	"2026-12-13T08:10:42Z"
+		}, {
+			"label":	"THE IRON ASTEROID BACK COVER",
+			"src":	"vol37_issue06_backcover.jpg",
+			"created":	"2026-12-13T08:10:49Z"
+		}]
+}

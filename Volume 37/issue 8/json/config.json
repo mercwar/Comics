@@ -1,0 +1,39 @@
+{
+	"volume":	37,
+	"issue":	"08",
+	"title":	"OUTER REACH",
+	"subtitle":	"THE MAGNETAR FORTRESS",
+	"pages":	[{
+			"label":	"THE MAGNETAR FORTRESS COVER",
+			"src":	"vol37_issue08_cover.jpg",
+			"created":	"2026-12-13T08:12:06Z"
+		}, {
+			"label":	"THE PULSAR CROWN",
+			"src":	"vol37_issue08_page01.jpg",
+			"created":	"2026-12-13T08:12:15Z"
+		}, {
+			"label":	"WALKING THE MAGNETIC STORM",
+			"src":	"vol37_issue08_page02.jpg",
+			"created":	"2026-12-13T08:12:23Z"
+		}, {
+			"label":	"THE POLARITY GUARD",
+			"src":	"vol37_issue08_page03.jpg",
+			"created":	"2026-12-13T08:12:31Z"
+		}, {
+			"label":	"WARDEN OF THE POLE",
+			"src":	"vol37_issue08_page04.jpg",
+			"created":	"2026-12-13T08:12:38Z"
+		}, {
+			"label":	"DEFLECTING THE BEAM",
+			"src":	"vol37_issue08_page05.jpg",
+			"created":	"2026-12-13T08:12:47Z"
+		}, {
+			"label":	"CALM IN THE MAGNETIC STORM",
+			"src":	"vol37_issue08_page06.jpg",
+			"created":	"2026-12-13T08:12:54Z"
+		}, {
+			"label":	"THE MAGNETAR FORTRESS BACK COVER",
+			"src":	"vol37_issue08_backcover.jpg",
+			"created":	"2026-12-13T08:13:05Z"
+		}]
+}

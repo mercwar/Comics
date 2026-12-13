@@ -1,0 +1,39 @@
+{
+	"volume":	35,
+	"issue":	"01",
+	"title":	"CHRONO BREACH",
+	"subtitle":	"ECHOES OF TOMORROW",
+	"pages":	[{
+			"label":	"ECHOES OF TOMORROW COVER",
+			"src":	"vol35_issue01_cover.jpg",
+			"created":	"2026-12-13T07:59:00Z"
+		}, {
+			"label":	"TEAR IN THE TIMELINE",
+			"src":	"vol35_issue01_page01.jpg",
+			"created":	"2026-12-13T07:59:06Z"
+		}, {
+			"label":	"THE STRANGER IN WHITE",
+			"src":	"vol35_issue01_page02.jpg",
+			"created":	"2026-12-13T07:59:15Z"
+		}, {
+			"label":	"CHRONO-WARDENS ATTACK",
+			"src":	"vol35_issue01_page03.jpg",
+			"created":	"2026-12-13T07:59:25Z"
+		}, {
+			"label":	"TWO TRONS UNITED",
+			"src":	"vol35_issue01_page04.jpg",
+			"created":	"2026-12-13T07:59:32Z"
+		}, {
+			"label":	"SEALING THE PARADOX",
+			"src":	"vol35_issue01_page05.jpg",
+			"created":	"2026-12-13T07:59:41Z"
+		}, {
+			"label":	"GUARDIANS OF TOMORROW",
+			"src":	"vol35_issue01_page06.jpg",
+			"created":	"2026-12-13T07:59:49Z"
+		}, {
+			"label":	"ECHOES OF TOMORROW BACK COVER",
+			"src":	"vol35_issue01_backcover.jpg",
+			"created":	"2026-12-13T07:59:55Z"
+		}]
+}

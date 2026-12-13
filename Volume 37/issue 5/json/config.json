@@ -1,0 +1,39 @@
+{
+	"volume":	37,
+	"issue":	"05",
+	"title":	"OUTER REACH",
+	"subtitle":	"THE CONSTELLATION SUMMIT",
+	"pages":	[{
+			"label":	"THE CONSTELLATION SUMMIT COVER",
+			"src":	"vol37_issue05_cover.jpg",
+			"created":	"2026-12-13T08:08:45Z"
+		}, {
+			"label":	"THE FOUR BANNERS",
+			"src":	"vol37_issue05_page01.jpg",
+			"created":	"2026-12-13T08:08:53Z"
+		}, {
+			"label":	"AMBUSH AT THE GATE",
+			"src":	"vol37_issue05_page02.jpg",
+			"created":	"2026-12-13T08:08:59Z"
+		}, {
+			"label":	"THE FOUR FLEETS RALLY",
+			"src":	"vol37_issue05_page03.jpg",
+			"created":	"2026-12-13T08:09:09Z"
+		}, {
+			"label":	"STORMING THE FLAGSHIP",
+			"src":	"vol37_issue05_page04.jpg",
+			"created":	"2026-12-13T08:09:17Z"
+		}, {
+			"label":	"THE CONSTELLATION CHARTER",
+			"src":	"vol37_issue05_page05.jpg",
+			"created":	"2026-12-13T08:09:25Z"
+		}, {
+			"label":	"HORIZON WITHOUT END",
+			"src":	"vol37_issue05_page06.jpg",
+			"created":	"2026-12-13T08:09:33Z"
+		}, {
+			"label":	"THE CONSTELLATION SUMMIT BACK COVER",
+			"src":	"vol37_issue05_backcover.jpg",
+			"created":	"2026-12-13T08:09:45Z"
+		}]
+}

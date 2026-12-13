@@ -1,0 +1,39 @@
+{
+	"volume":	37,
+	"issue":	"04",
+	"title":	"OUTER REACH",
+	"subtitle":	"THE VERDANT ARK",
+	"pages":	[{
+			"label":	"THE VERDANT ARK COVER",
+			"src":	"vol37_issue04_cover.jpg",
+			"created":	"2026-12-13T08:07:43Z"
+		}, {
+			"label":	"OVERGROWN PARADISE",
+			"src":	"vol37_issue04_page01.jpg",
+			"created":	"2026-12-13T08:07:50Z"
+		}, {
+			"label":	"THE LIVING LABYRINTH",
+			"src":	"vol37_issue04_page02.jpg",
+			"created":	"2026-12-13T08:07:56Z"
+		}, {
+			"label":	"SWARM OF THE CANOPY",
+			"src":	"vol37_issue04_page03.jpg",
+			"created":	"2026-12-13T08:08:04Z"
+		}, {
+			"label":	"THE VERDANT COLOSSUS",
+			"src":	"vol37_issue04_page04.jpg",
+			"created":	"2026-12-13T08:08:11Z"
+		}, {
+			"label":	"HARMONY OF NATURE AND STEEL",
+			"src":	"vol37_issue04_page05.jpg",
+			"created":	"2026-12-13T08:08:18Z"
+		}, {
+			"label":	"THE FOUR BEACONS UNITED",
+			"src":	"vol37_issue04_page06.jpg",
+			"created":	"2026-12-13T08:08:26Z"
+		}, {
+			"label":	"THE VERDANT ARK BACK COVER",
+			"src":	"vol37_issue04_backcover.jpg",
+			"created":	"2026-12-13T08:08:37Z"
+		}]
+}

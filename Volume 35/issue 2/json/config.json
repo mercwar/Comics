@@ -1,0 +1,39 @@
+{
+	"volume":	35,
+	"issue":	"02",
+	"title":	"CHRONO BREACH",
+	"subtitle":	"THE PARADOX CITADEL",
+	"pages":	[{
+			"label":	"THE PARADOX CITADEL COVER",
+			"src":	"vol35_issue02_cover.jpg",
+			"created":	"2026-12-13T08:00:07Z"
+		}, {
+			"label":	"DISTRESS FROM ZERO-TIME",
+			"src":	"vol35_issue02_page01.jpg",
+			"created":	"2026-12-13T08:00:14Z"
+		}, {
+			"label":	"THE CLOCKWORK VOID",
+			"src":	"vol35_issue02_page02.jpg",
+			"created":	"2026-12-13T08:00:21Z"
+		}, {
+			"label":	"THE PRIME ARBITER",
+			"src":	"vol35_issue02_page03.jpg",
+			"created":	"2026-12-13T08:00:28Z"
+		}, {
+			"label":	"SHATTERING THE STASIS",
+			"src":	"vol35_issue02_page04.jpg",
+			"created":	"2026-12-13T08:00:34Z"
+		}, {
+			"label":	"HEART OF THE CHRONOMETER",
+			"src":	"vol35_issue02_page05.jpg",
+			"created":	"2026-12-13T08:00:43Z"
+		}, {
+			"label":	"UNBROKEN ACROSS TIME",
+			"src":	"vol35_issue02_page06.jpg",
+			"created":	"2026-12-13T08:00:51Z"
+		}, {
+			"label":	"THE PARADOX CITADEL BACK COVER",
+			"src":	"vol35_issue02_backcover.jpg",
+			"created":	"2026-12-13T08:00:58Z"
+		}]
+}

@@ -1,0 +1,39 @@
+{
+	"volume":	34,
+	"issue":	"01",
+	"title":	"SOLAR FRONTIER",
+	"subtitle":	"THE STARFORGE",
+	"pages":	[{
+			"label":	"THE STARFORGE COVER",
+			"src":	"vol34_issue01_cover.jpg",
+			"created":	"2026-12-13T07:56:30Z"
+		}, {
+			"label":	"ECHO FROM THE BLUE STAR",
+			"src":	"vol34_issue01_page01.jpg",
+			"created":	"2026-12-13T07:56:37Z"
+		}, {
+			"label":	"THE ANVIL OF STARS",
+			"src":	"vol34_issue01_page02.jpg",
+			"created":	"2026-12-13T07:56:44Z"
+		}, {
+			"label":	"AWAKENING OF THE COLOSSI",
+			"src":	"vol34_issue01_page03.jpg",
+			"created":	"2026-12-13T07:56:51Z"
+		}, {
+			"label":	"WINGS OVER THE FURNACE",
+			"src":	"vol34_issue01_page04.jpg",
+			"created":	"2026-12-13T07:56:58Z"
+		}, {
+			"label":	"THE SOLAR KEYSTONE",
+			"src":	"vol34_issue01_page05.jpg",
+			"created":	"2026-12-13T07:57:05Z"
+		}, {
+			"label":	"HEART OF THE STARFORGE",
+			"src":	"vol34_issue01_page06.jpg",
+			"created":	"2026-12-13T07:57:12Z"
+		}, {
+			"label":	"THE STARFORGE BACK COVER",
+			"src":	"vol34_issue01_backcover.jpg",
+			"created":	"2026-12-13T07:57:19Z"
+		}]
+}

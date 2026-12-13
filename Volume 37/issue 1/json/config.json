@@ -1,0 +1,39 @@
+{
+	"volume":	37,
+	"issue":	"01",
+	"title":	"OUTER REACH",
+	"subtitle":	"THE EMBER COLONY",
+	"pages":	[{
+			"label":	"THE EMBER COLONY COVER",
+			"src":	"vol37_issue01_cover.jpg",
+			"created":	"2026-12-13T08:03:44Z"
+		}, {
+			"label":	"BEACON IN THE ASH",
+			"src":	"vol37_issue01_page01.jpg",
+			"created":	"2026-12-13T08:03:55Z"
+		}, {
+			"label":	"THE FRONTIER DEFENDERS",
+			"src":	"vol37_issue01_page02.jpg",
+			"created":	"2026-12-13T08:04:01Z"
+		}, {
+			"label":	"MARCH OF THE MAGMA-DRILLERS",
+			"src":	"vol37_issue01_page03.jpg",
+			"created":	"2026-12-13T08:04:10Z"
+		}, {
+			"label":	"TITANS OF ASH AND STEEL",
+			"src":	"vol37_issue01_page04.jpg",
+			"created":	"2026-12-13T08:04:19Z"
+		}, {
+			"label":	"BREAKING THE SIEGE",
+			"src":	"vol37_issue01_page05.jpg",
+			"created":	"2026-12-13T08:04:27Z"
+		}, {
+			"label":	"LIGHT OVER THE ASHES",
+			"src":	"vol37_issue01_page06.jpg",
+			"created":	"2026-12-13T08:04:35Z"
+		}, {
+			"label":	"THE EMBER COLONY BACK COVER",
+			"src":	"vol37_issue01_backcover.jpg",
+			"created":	"2026-12-13T08:04:42Z"
+		}]
+}

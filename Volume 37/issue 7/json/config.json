@@ -1,0 +1,39 @@
+{
+	"volume":	37,
+	"issue":	"07",
+	"title":	"OUTER REACH",
+	"subtitle":	"THE GHOST FLEET",
+	"pages":	[{
+			"label":	"THE GHOST FLEET COVER",
+			"src":	"vol37_issue07_cover.jpg",
+			"created":	"2026-12-13T08:11:00Z"
+		}, {
+			"label":	"THE SARGASSO DRIFT",
+			"src":	"vol37_issue07_page01.jpg",
+			"created":	"2026-12-13T08:11:09Z"
+		}, {
+			"label":	"AWAKENING OF THE DERELICTS",
+			"src":	"vol37_issue07_page02.jpg",
+			"created":	"2026-12-13T08:11:16Z"
+		}, {
+			"label":	"THE NULL-WRAITHS",
+			"src":	"vol37_issue07_page03.jpg",
+			"created":	"2026-12-13T08:11:24Z"
+		}, {
+			"label":	"BRIDGE OF ECHOES",
+			"src":	"vol37_issue07_page04.jpg",
+			"created":	"2026-12-13T08:11:31Z"
+		}, {
+			"label":	"SILENCING THE WRAITH",
+			"src":	"vol37_issue07_page05.jpg",
+			"created":	"2026-12-13T08:11:39Z"
+		}, {
+			"label":	"SALUTE TO THE FALLEN",
+			"src":	"vol37_issue07_page06.jpg",
+			"created":	"2026-12-13T08:11:47Z"
+		}, {
+			"label":	"THE GHOST FLEET BACK COVER",
+			"src":	"vol37_issue07_backcover.jpg",
+			"created":	"2026-12-13T08:11:57Z"
+		}]
+}

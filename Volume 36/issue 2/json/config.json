@@ -1,0 +1,39 @@
+{
+	"volume":	36,
+	"issue":	"02",
+	"title":	"ABYSSAL HORIZON",
+	"subtitle":	"TRENCH OF SECRETS",
+	"pages":	[{
+			"label":	"TRENCH OF SECRETS COVER",
+			"src":	"vol36_issue02_cover.jpg",
+			"created":	"2026-12-13T08:02:34Z"
+		}, {
+			"label":	"THE SUNKEN MONOLITH",
+			"src":	"vol36_issue02_page01.jpg",
+			"created":	"2026-12-13T08:02:44Z"
+		}, {
+			"label":	"CHAMBER OF THE FIRST NAVIGATORS",
+			"src":	"vol36_issue02_page02.jpg",
+			"created":	"2026-12-13T08:02:50Z"
+		}, {
+			"label":	"STALKERS IN THE VAULT",
+			"src":	"vol36_issue02_page03.jpg",
+			"created":	"2026-12-13T08:03:00Z"
+		}, {
+			"label":	"THE ABYSSAL OVERLORD",
+			"src":	"vol36_issue02_page04.jpg",
+			"created":	"2026-12-13T08:03:09Z"
+		}, {
+			"label":	"RISING FROM THE ABYSS",
+			"src":	"vol36_issue02_page05.jpg",
+			"created":	"2026-12-13T08:03:18Z"
+		}, {
+			"label":	"CHARTING THE LOST WORLDS",
+			"src":	"vol36_issue02_page06.jpg",
+			"created":	"2026-12-13T08:03:25Z"
+		}, {
+			"label":	"TRENCH OF SECRETS BACK COVER",
+			"src":	"vol36_issue02_backcover.jpg",
+			"created":	"2026-12-13T08:03:32Z"
+		}]
+}

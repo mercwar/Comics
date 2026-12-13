@@ -1,0 +1,39 @@
+{
+	"volume":	33,
+	"issue":	"02",
+	"title":	"NEON DYNASTY",
+	"subtitle":	"CHROME UNDERGROUND",
+	"pages":	[{
+			"label":	"CHROME UNDERGROUND COVER",
+			"src":	"vol33_issue02_cover.jpg",
+			"created":	"2026-12-13T07:53:03Z"
+		}, {
+			"label":	"THE SUBTERRANEAN SIGNAL",
+			"src":	"vol33_issue02_page01.jpg",
+			"created":	"2026-12-13T07:53:15Z"
+		}, {
+			"label":	"THE TUNNEL DROP",
+			"src":	"vol33_issue02_page02.jpg",
+			"created":	"2026-12-13T07:53:23Z"
+		}, {
+			"label":	"CARGO CAR GAUNTLET",
+			"src":	"vol33_issue02_page03.jpg",
+			"created":	"2026-12-13T07:53:31Z"
+		}, {
+			"label":	"THUNDER ON THE ROOF",
+			"src":	"vol33_issue02_page04.jpg",
+			"created":	"2026-12-13T07:53:41Z"
+		}, {
+			"label":	"EMERGENCY OVERRIDE",
+			"src":	"vol33_issue02_page05.jpg",
+			"created":	"2026-12-13T07:53:51Z"
+		}, {
+			"label":	"SAFE ARRIVAL",
+			"src":	"vol33_issue02_page06.jpg",
+			"created":	"2026-12-13T07:53:58Z"
+		}, {
+			"label":	"CHROME UNDERGROUND BACK COVER",
+			"src":	"vol33_issue02_backcover.jpg",
+			"created":	"2026-12-13T07:54:05Z"
+		}]
+}

@@ -1,0 +1,39 @@
+{
+	"volume":	37,
+	"issue":	"03",
+	"title":	"OUTER REACH",
+	"subtitle":	"THE STORM CITADEL",
+	"pages":	[{
+			"label":	"THE STORM CITADEL COVER",
+			"src":	"vol37_issue03_cover.jpg",
+			"created":	"2026-12-13T08:06:27Z"
+		}, {
+			"label":	"CITY IN THE CLOUDS",
+			"src":	"vol37_issue03_page01.jpg",
+			"created":	"2026-12-13T08:06:35Z"
+		}, {
+			"label":	"THE SKY-BRIDGE",
+			"src":	"vol37_issue03_page02.jpg",
+			"created":	"2026-12-13T08:06:43Z"
+		}, {
+			"label":	"DANCE IN THE LIGHTNING",
+			"src":	"vol37_issue03_page03.jpg",
+			"created":	"2026-12-13T08:06:49Z"
+		}, {
+			"label":	"THE SKY-CORSAIR CAPTAIN",
+			"src":	"vol37_issue03_page04.jpg",
+			"created":	"2026-12-13T08:07:02Z"
+		}, {
+			"label":	"RESTORING THE LIFT-CORE",
+			"src":	"vol37_issue03_page05.jpg",
+			"created":	"2026-12-13T08:07:13Z"
+		}, {
+			"label":	"SUNBREAK OVER TEMPEST-9",
+			"src":	"vol37_issue03_page06.jpg",
+			"created":	"2026-12-13T08:07:21Z"
+		}, {
+			"label":	"THE STORM CITADEL BACK COVER",
+			"src":	"vol37_issue03_backcover.jpg",
+			"created":	"2026-12-13T08:07:30Z"
+		}]
+}
